@@ -340,6 +340,19 @@
       "minAppVersion": "0.8.3"
     },
     {
+      "id": "en.kenscans",
+      "name": "Ken Scans",
+      "version": 1,
+      "iconURL": "icons/en.kenscans-v1.png",
+      "downloadURL": "sources/en.kenscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://kencomics.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.kewnscans",
       "name": "Kewn Scans",
       "version": 1,
@@ -693,15 +706,28 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 49,
-      "iconURL": "icons/en.readcomicsonline-v49.png",
-      "downloadURL": "sources/en.readcomicsonline-v49.aix",
+      "version": 50,
+      "iconURL": "icons/en.readcomicsonline-v50.png",
+      "downloadURL": "sources/en.readcomicsonline-v50.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
       "baseURL": "https://readcomicsonline.ru",
       "minAppVersion": "0.9"
+    },
+    {
+      "id": "en.rinkocomics",
+      "name": "Rinko Comics",
+      "version": 1,
+      "iconURL": "icons/en.rinkocomics-v1.png",
+      "downloadURL": "sources/en.rinkocomics-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 0,
+      "baseURL": "https://rinkocomics.com",
+      "minAppVersion": "0.7.1"
     },
     {
       "id": "en.rizzfables",
@@ -771,14 +797,14 @@
     {
       "id": "en.sirenscans",
       "name": "Siren Scans",
-      "version": 1,
-      "iconURL": "icons/en.sirenscans-v1.png",
-      "downloadURL": "sources/en.sirenscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.sirenscans-v2.png",
+      "downloadURL": "sources/en.sirenscans-v2.aix",
       "languages": [
         "en"
       ],
       "contentRating": 0,
-      "baseURL": "https://sirenscans.com",
+      "baseURL": "https://sirenscans.net",
       "minAppVersion": "0.8.3"
     },
     {
@@ -805,6 +831,19 @@
       ],
       "contentRating": 0,
       "baseURL": "https://tcbonepiecechapters.com",
+      "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "en.templescan",
+      "name": "Temple Scan",
+      "version": 1,
+      "iconURL": "icons/en.templescan-v1.png",
+      "downloadURL": "sources/en.templescan-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://templetoons.com",
       "minAppVersion": "0.7.1"
     },
     {
@@ -1248,10 +1287,10 @@
     },
     {
       "id": "multi.mangadotnet",
-      "name": "Mangadotnet",
-      "version": 10,
-      "iconURL": "icons/multi.mangadotnet-v10.png",
-      "downloadURL": "sources/multi.mangadotnet-v10.aix",
+      "name": "MangaDot",
+      "version": 11,
+      "iconURL": "icons/multi.mangadotnet-v11.png",
+      "downloadURL": "sources/multi.mangadotnet-v11.aix",
       "languages": [
         "ar",
         "bg",
@@ -1376,6 +1415,42 @@
       ],
       "contentRating": 2,
       "baseURL": "https://nhentai.net",
+      "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "multi.onisaga",
+      "name": "OniSaga",
+      "version": 1,
+      "iconURL": "icons/multi.onisaga-v1.png",
+      "downloadURL": "sources/multi.onisaga-v1.aix",
+      "languages": [
+        "en",
+        "ar",
+        "bg",
+        "bn",
+        "de",
+        "es",
+        "es-419",
+        "fa",
+        "fr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "pt-BR",
+        "ru",
+        "th",
+        "tr",
+        "uk",
+        "vi",
+        "zh",
+        "zh-Hant"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://onisaga.com",
       "minAppVersion": "0.7.1"
     },
     {
