@@ -706,9 +706,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 50,
-      "iconURL": "icons/en.readcomicsonline-v50.png",
-      "downloadURL": "sources/en.readcomicsonline-v50.aix",
+      "version": 51,
+      "iconURL": "icons/en.readcomicsonline-v51.png",
+      "downloadURL": "sources/en.readcomicsonline-v51.aix",
       "languages": [
         "en"
       ],
