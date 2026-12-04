@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-01T04:43:47+00:00",
+  "generatedAt": "2026-12-04T22:00:58+00:00",
   "sourceCount": 99,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -571,14 +571,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 51,
-      "file": "sources/en.readcomicsonline-v51.aix",
+      "version": 52,
+      "file": "sources/en.readcomicsonline-v52.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "e54848458c1be7cb0b0f804168a5d0991e630f87110b9842150b848a8394c53b",
+      "sha256": "098c5420216c03904d4de2133360ad5af0cc6a94d05d59136f6f2ecce4d3c6b0",
       "upstreamVersion": 3,
-      "upstreamSha256": "48dafbec67264835c651cc7339d69bdecce770e73f562763a1fd01c7bdbfb099",
+      "upstreamSha256": "81a730073db991586e075daf7d139b428b6c492a4183f9a3ee2520554af2a389",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -895,12 +895,12 @@
     {
       "id": "multi.mangaball",
       "name": "MangaBall",
-      "version": 1,
-      "file": "sources/multi.mangaball-v1.aix",
+      "version": 2,
+      "file": "sources/multi.mangaball-v2.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.mangaball-v1.aix",
-      "sha256": "c704eb7398a5bc0b76ade92cd715b78a510ca03142c1763c988eb3a766498b35"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.mangaball-v2.aix",
+      "sha256": "18276c06fba8a3b7ac6ea54b93dae248f095087356a0b7c5e970d23fd4ec20cb"
     },
     {
       "id": "multi.mangadex",

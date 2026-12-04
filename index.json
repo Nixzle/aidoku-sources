@@ -706,9 +706,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 51,
-      "iconURL": "icons/en.readcomicsonline-v51.png",
-      "downloadURL": "sources/en.readcomicsonline-v51.aix",
+      "version": 52,
+      "iconURL": "icons/en.readcomicsonline-v52.png",
+      "downloadURL": "sources/en.readcomicsonline-v52.aix",
       "languages": [
         "en"
       ],
@@ -1176,9 +1176,9 @@
     {
       "id": "multi.mangaball",
       "name": "MangaBall",
-      "version": 1,
-      "iconURL": "icons/multi.mangaball-v1.png",
-      "downloadURL": "sources/multi.mangaball-v1.aix",
+      "version": 2,
+      "iconURL": "icons/multi.mangaball-v2.png",
+      "downloadURL": "sources/multi.mangaball-v2.aix",
       "languages": [
         "en",
         "ar",
@@ -1216,7 +1216,7 @@
         "zh"
       ],
       "contentRating": 1,
-      "baseURL": "https://mangaball.com",
+      "baseURL": "https://mangaball.net",
       "minAppVersion": "0.7.1"
     },
     {
