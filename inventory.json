@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-04T22:00:58+00:00",
-  "sourceCount": 99,
+  "generatedAt": "2026-12-05T21:54:32+00:00",
+  "sourceCount": 98,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -571,14 +571,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 52,
-      "file": "sources/en.readcomicsonline-v52.aix",
+      "version": 53,
+      "file": "sources/en.readcomicsonline-v53.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "098c5420216c03904d4de2133360ad5af0cc6a94d05d59136f6f2ecce4d3c6b0",
+      "sha256": "8f5fe063f77ac607ee9d850cea77fc13f47bb9c54bd8163485b634e558b04b10",
       "upstreamVersion": 3,
-      "upstreamSha256": "81a730073db991586e075daf7d139b428b6c492a4183f9a3ee2520554af2a389",
+      "upstreamSha256": "b50672ea3e40a39525168b3596e4f920024ef139fcecde6db615cea26cd853f2",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -721,16 +721,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonilyme-v3.aix",
       "sha256": "b1aea3e4daf05d9fd2581722419a9de16713128568d4ec42b22a5495047d96da"
-    },
-    {
-      "id": "en.toonkotsu",
-      "name": "Toonkotsu",
-      "version": 2,
-      "file": "sources/en.toonkotsu-v2.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v2.aix",
-      "sha256": "753c7ef31340c602ab4e4e44fb4380ab3ee82fda14379583a60fa9c20a65dfc2"
     },
     {
       "id": "en.toonx",
