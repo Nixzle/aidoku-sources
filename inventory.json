@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-05T21:54:32+00:00",
+  "generatedAt": "2026-12-06T21:53:42+00:00",
   "sourceCount": 98,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -571,14 +571,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 53,
-      "file": "sources/en.readcomicsonline-v53.aix",
+      "version": 54,
+      "file": "sources/en.readcomicsonline-v54.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "8f5fe063f77ac607ee9d850cea77fc13f47bb9c54bd8163485b634e558b04b10",
+      "sha256": "00d86accdc4bec5db964e479059719ac1802d52d6cab3a855fb0ea91cfa23112",
       "upstreamVersion": 3,
-      "upstreamSha256": "b50672ea3e40a39525168b3596e4f920024ef139fcecde6db615cea26cd853f2",
+      "upstreamSha256": "9c2c5d133616e565048843571a2e8d8c9c2b36eef6f5965d69ee2c919b45c290",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
