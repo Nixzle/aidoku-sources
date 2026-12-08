@@ -56,9 +56,9 @@
     {
       "id": "en.atsumaru",
       "name": "Atsumaru",
-      "version": 1,
-      "iconURL": "icons/en.atsumaru-v1.png",
-      "downloadURL": "sources/en.atsumaru-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.atsumaru-v2.png",
+      "downloadURL": "sources/en.atsumaru-v2.aix",
       "languages": [
         "en"
       ],
@@ -80,6 +80,19 @@
       "minAppVersion": "0.7.1"
     },
     {
+      "id": "en.bunmanga",
+      "name": "BunManga",
+      "version": 1,
+      "iconURL": "icons/en.bunmanga-v1.png",
+      "downloadURL": "sources/en.bunmanga-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://bunmanga.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.chikari",
       "name": "Chikari",
       "version": 4,
@@ -90,6 +103,19 @@
       ],
       "contentRating": 1,
       "baseURL": "https://chikari.moe",
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.cocomic",
+      "name": "Cocomic",
+      "version": 1,
+      "iconURL": "icons/en.cocomic-v1.png",
+      "downloadURL": "sources/en.cocomic-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://cocomic.co",
       "minAppVersion": "0.8.3"
     },
     {
@@ -249,6 +275,19 @@
       "minAppVersion": "0.8.3"
     },
     {
+      "id": "en.gourmetscans",
+      "name": "Gourmet Scans",
+      "version": 1,
+      "iconURL": "icons/en.gourmetscans-v1.png",
+      "downloadURL": "sources/en.gourmetscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://gourmetsupremacy.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.guya",
       "name": "Guya",
       "version": 2,
@@ -342,9 +381,9 @@
     {
       "id": "en.kenscans",
       "name": "Ken Scans",
-      "version": 1,
-      "iconURL": "icons/en.kenscans-v1.png",
-      "downloadURL": "sources/en.kenscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.kenscans-v2.png",
+      "downloadURL": "sources/en.kenscans-v2.aix",
       "languages": [
         "en"
       ],
@@ -376,6 +415,19 @@
       ],
       "contentRating": 1,
       "baseURL": "https://kingofshojo.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.ksgroupscans",
+      "name": "KS Group Scans",
+      "version": 1,
+      "iconURL": "icons/en.ksgroupscans-v1.png",
+      "downloadURL": "sources/en.ksgroupscans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://ksgroupscans.com",
       "minAppVersion": "0.8.3"
     },
     {
@@ -483,6 +535,19 @@
       "minAppVersion": "0.7.1"
     },
     {
+      "id": "en.mangafree",
+      "name": "MangaFree",
+      "version": 1,
+      "iconURL": "icons/en.mangafree-v1.png",
+      "downloadURL": "sources/en.mangafree-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://mangafree.info",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.mangago",
       "name": "Mangago",
       "version": 4,
@@ -522,6 +587,19 @@
       "minAppVersion": "0.7.1"
     },
     {
+      "id": "en.mangamaniacs",
+      "name": "MangaManiacs",
+      "version": 1,
+      "iconURL": "icons/en.mangamaniacs-v1.png",
+      "downloadURL": "sources/en.mangamaniacs-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://mangamaniacs.org",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.manganato",
       "name": "MangaNato",
       "version": 8,
@@ -548,17 +626,43 @@
       "minAppVersion": "0.7.1"
     },
     {
+      "id": "en.mangaowlio",
+      "name": "MangaOwl.io",
+      "version": 1,
+      "iconURL": "icons/en.mangaowlio-v1.png",
+      "downloadURL": "sources/en.mangaowlio-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://mangaowl.io",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.mangareadorg",
       "name": "MangaRead.org",
-      "version": 2,
-      "iconURL": "icons/en.mangareadorg-v2.png",
-      "downloadURL": "sources/en.mangareadorg-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.mangareadorg-v3.png",
+      "downloadURL": "sources/en.mangareadorg-v3.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
       "baseURL": "https://www.mangaread.org",
-      "minAppVersion": "0.7.1"
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.mangasushi",
+      "name": "Mangasushi",
+      "version": 1,
+      "iconURL": "icons/en.mangasushi-v1.png",
+      "downloadURL": "sources/en.mangasushi-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://mangasushi.org",
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "en.mangataro",
@@ -571,6 +675,19 @@
       ],
       "contentRating": 1,
       "baseURL": "https://mangataro.org",
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.manhuanext",
+      "name": "ManhuaNext",
+      "version": 1,
+      "iconURL": "icons/en.manhuanext-v1.png",
+      "downloadURL": "sources/en.manhuanext-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://manhuanext.com",
       "minAppVersion": "0.8.3"
     },
     {
@@ -706,15 +823,28 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 54,
-      "iconURL": "icons/en.readcomicsonline-v54.png",
-      "downloadURL": "sources/en.readcomicsonline-v54.aix",
+      "version": 55,
+      "iconURL": "icons/en.readcomicsonline-v55.png",
+      "downloadURL": "sources/en.readcomicsonline-v55.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
       "baseURL": "https://readcomicsonline.ru",
       "minAppVersion": "0.9"
+    },
+    {
+      "id": "en.renascans",
+      "name": "Renascans",
+      "version": 1,
+      "iconURL": "icons/en.renascans-v1.png",
+      "downloadURL": "sources/en.renascans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://renascans.net",
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "en.rinkocomics",
@@ -766,6 +896,19 @@
       ],
       "contentRating": 1,
       "baseURL": "https://roliascan.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.s2read",
+      "name": "S2Read",
+      "version": 1,
+      "iconURL": "icons/en.s2read-v1.png",
+      "downloadURL": "sources/en.s2read-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://s2read.com",
       "minAppVersion": "0.8.3"
     },
     {
@@ -875,15 +1018,15 @@
     {
       "id": "en.toonily",
       "name": "Toonily",
-      "version": 10,
-      "iconURL": "icons/en.toonily-v10.png",
-      "downloadURL": "sources/en.toonily-v10.aix",
+      "version": 11,
+      "iconURL": "icons/en.toonily-v11.png",
+      "downloadURL": "sources/en.toonily-v11.aix",
       "languages": [
         "en"
       ],
       "contentRating": 2,
       "baseURL": "https://toonily.com",
-      "minAppVersion": "0.7.1"
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "en.toonilyme",
@@ -923,6 +1066,19 @@
       "contentRating": 1,
       "baseURL": "https://toonz.to",
       "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "en.tritiniascans",
+      "name": "Tritinia Scans",
+      "version": 1,
+      "iconURL": "icons/en.tritiniascans-v1.png",
+      "downloadURL": "sources/en.tritiniascans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://tritinia.org",
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "en.valirscans",
@@ -1005,15 +1161,15 @@
     {
       "id": "en.webtoonxyz",
       "name": "WebtoonXYZ",
-      "version": 2,
-      "iconURL": "icons/en.webtoonxyz-v2.png",
-      "downloadURL": "sources/en.webtoonxyz-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.webtoonxyz-v3.png",
+      "downloadURL": "sources/en.webtoonxyz-v3.aix",
       "languages": [
         "en"
       ],
       "contentRating": 2,
       "baseURL": "https://www.webtoon.xyz",
-      "minAppVersion": "0.7.1"
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "en.weebcentral",
@@ -1027,6 +1183,32 @@
       "contentRating": 1,
       "baseURL": "https://weebcentral.com",
       "minAppVersion": "0.7.1"
+    },
+    {
+      "id": "en.zazamanga",
+      "name": "ZazaManga",
+      "version": 1,
+      "iconURL": "icons/en.zazamanga-v1.png",
+      "downloadURL": "sources/en.zazamanga-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.zazamanga.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.zinmanga",
+      "name": "Zin Manga",
+      "version": 1,
+      "iconURL": "icons/en.zinmanga-v1.png",
+      "downloadURL": "sources/en.zinmanga-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://www.zinmanga.net",
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "multi.cubari",
@@ -1072,15 +1254,15 @@
     {
       "id": "multi.grabberzone",
       "name": "GrabberZone",
-      "version": 1,
-      "iconURL": "icons/multi.grabberzone-v1.png",
-      "downloadURL": "sources/multi.grabberzone-v1.aix",
+      "version": 2,
+      "iconURL": "icons/multi.grabberzone-v2.png",
+      "downloadURL": "sources/multi.grabberzone-v2.aix",
       "languages": [
         "multi"
       ],
       "contentRating": 0,
       "baseURL": "https://grabber.zone",
-      "minAppVersion": "0.7.1"
+      "minAppVersion": "0.8.3"
     },
     {
       "id": "multi.hitomi",
