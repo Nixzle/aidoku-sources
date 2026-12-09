@@ -194,18 +194,6 @@
       "baseURL": "https://w.mangairo.com"
     },
     {
-      "id": "en.mangakatana",
-      "name": "MangaKatana",
-      "version": 3,
-      "iconURL": "icons/en.mangakatana-v3.png",
-      "downloadURL": "sources/en.mangakatana-v3.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://mangakatana.com"
-    },
-    {
       "id": "en.mangapill",
       "name": "MangaPill",
       "version": 2,
