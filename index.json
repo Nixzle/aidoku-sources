@@ -108,9 +108,9 @@
     {
       "id": "en.chikari",
       "name": "Chikari",
-      "version": 4,
-      "iconURL": "icons/en.chikari-v4.png",
-      "downloadURL": "sources/en.chikari-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.chikari-v5.png",
+      "downloadURL": "sources/en.chikari-v5.aix",
       "languages": [
         "en"
       ],
@@ -678,6 +678,19 @@
       "minAppVersion": "0.8.3"
     },
     {
+      "id": "en.mangapill",
+      "name": "MangaPill",
+      "version": 3,
+      "iconURL": "icons/en.mangapill-v3.png",
+      "downloadURL": "sources/en.mangapill-v3.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://mangapill.com",
+      "minAppVersion": "0.7.1"
+    },
+    {
       "id": "en.mangareadorg",
       "name": "MangaRead.org",
       "version": 3,
@@ -810,9 +823,9 @@
     {
       "id": "en.novelbuddy",
       "name": "NovelBuddy",
-      "version": 10,
-      "iconURL": "icons/en.novelbuddy-v10.png",
-      "downloadURL": "sources/en.novelbuddy-v10.aix",
+      "version": 11,
+      "iconURL": "icons/en.novelbuddy-v11.png",
+      "downloadURL": "sources/en.novelbuddy-v11.aix",
       "languages": [
         "en"
       ],
@@ -862,9 +875,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 56,
-      "iconURL": "icons/en.readcomicsonline-v56.png",
-      "downloadURL": "sources/en.readcomicsonline-v56.aix",
+      "version": 57,
+      "iconURL": "icons/en.readcomicsonline-v57.png",
+      "downloadURL": "sources/en.readcomicsonline-v57.aix",
       "languages": [
         "en"
       ],
@@ -948,19 +961,6 @@
       ],
       "contentRating": 1,
       "baseURL": "https://roliascan.com",
-      "minAppVersion": "0.8.3"
-    },
-    {
-      "id": "en.s2read",
-      "name": "S2Read",
-      "version": 1,
-      "iconURL": "icons/en.s2read-v1.png",
-      "downloadURL": "sources/en.s2read-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://s2read.com",
       "minAppVersion": "0.8.3"
     },
     {

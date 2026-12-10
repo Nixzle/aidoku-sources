@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-09T00:43:16+00:00",
+  "generatedAt": "2026-12-10T05:03:36+00:00",
   "sourceCount": 118,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -107,12 +107,12 @@
     {
       "id": "en.chikari",
       "name": "Chikari",
-      "version": 4,
-      "file": "sources/en.chikari-v4.aix",
+      "version": 5,
+      "file": "sources/en.chikari-v5.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.chikari-v4.aix",
-      "sha256": "f997e9c681113cd2748c79b676553e776566b34b1c5f109ed3034513f3585ff7"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.chikari-v5.aix",
+      "sha256": "034494afef678137e3c0178ee56e58c1208192c7017f03115d75c694f88097b4"
     },
     {
       "id": "en.cocomic",
@@ -549,6 +549,16 @@
       "sha256": "56368f503c9ad20457195cacfeff861e787f413187bac7e51f914aa81b676580"
     },
     {
+      "id": "en.mangapill",
+      "name": "MangaPill",
+      "version": 3,
+      "file": "sources/en.mangapill-v3.aix",
+      "repository": "Aidoku-Community/sources",
+      "license": "MIT OR Apache-2.0",
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.mangapill-v3.aix",
+      "sha256": "99c3f86e8407e1d90a1c6ff84b8c9ad502d3ab44e463a5c3be19204792f73871"
+    },
+    {
       "id": "en.mangareadorg",
       "name": "MangaRead.org",
       "version": 3,
@@ -651,12 +661,12 @@
     {
       "id": "en.novelbuddy",
       "name": "NovelBuddy",
-      "version": 10,
-      "file": "sources/en.novelbuddy-v10.aix",
+      "version": 11,
+      "file": "sources/en.novelbuddy-v11.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.novelbuddy-v10.aix",
-      "sha256": "4cbb7a6a8ef9256370b8969937a74fe69211f0a2a567511453bebe3fda4aa511"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.novelbuddy-v11.aix",
+      "sha256": "492b607d50e2db2f88417f272d68ebe5c2084106f332017138093db341636285"
     },
     {
       "id": "en.nyxscans",
@@ -691,14 +701,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 56,
-      "file": "sources/en.readcomicsonline-v56.aix",
+      "version": 57,
+      "file": "sources/en.readcomicsonline-v57.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "acbe9f6b1752990252cd26b75a294cc9bbab616cd0c97522b6e2c62356c47c61",
+      "sha256": "66b5382cf9e914bea9679fbfb866579fb2147c0bb44f18027dd3343f85f7b5e5",
       "upstreamVersion": 3,
-      "upstreamSha256": "bf47062e50f360382f5d03cd68dd4b57ed5428218f826f5f07883e3b14fe4503",
+      "upstreamSha256": "c2c282b93e9268425fe74d9555e7474d5cab1694997ebc7784322be49617114d",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -761,16 +771,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.roliascan-v2.aix",
       "sha256": "557aa222f5dd1e43d08b631b83a24092a63173973de08bf9eec83bbfa347bed7"
-    },
-    {
-      "id": "en.s2read",
-      "name": "S2Read",
-      "version": 1,
-      "file": "sources/en.s2read-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.s2read-v1.aix",
-      "sha256": "e582bf5a43c970d66db957b2b915df967d257dd255927f6b64f4e84ba0b9246a"
     },
     {
       "id": "en.sanascans",

@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Legacy Public English Aidoku Sources",
-  "generatedAt": "2026-12-09T00:43:16+00:00",
-  "sourceCount": 45,
+  "generatedAt": "2026-12-10T05:03:36+00:00",
+  "sourceCount": 44,
   "catalogPolicy": "Older unique packages not present in the maintained catalog; these may no longer work",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -198,16 +198,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": null,
       "sha256": "fd23b981a8154b358329c29e6ae6c5d2900c6a8c04f89cdf2b01614667cc00e9"
-    },
-    {
-      "id": "en.mangapill",
-      "name": "MangaPill",
-      "version": 2,
-      "file": "sources/en.mangapill-v2.aix",
-      "repository": "tachibana-shin/aidoku-community-sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": null,
-      "sha256": "e49fdfb1a7074007e7dd2f30d838ab325ff5ac91eaa6ef24eeaca3f761c0be8a"
     },
     {
       "id": "en.manhuafast",
