@@ -810,9 +810,9 @@
     {
       "id": "en.novelarchive",
       "name": "Novel Archive",
-      "version": 1,
-      "iconURL": "icons/en.novelarchive-v1.png",
-      "downloadURL": "sources/en.novelarchive-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.novelarchive-v2.png",
+      "downloadURL": "sources/en.novelarchive-v2.aix",
       "languages": [
         "en"
       ],
@@ -875,9 +875,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 58,
-      "iconURL": "icons/en.readcomicsonline-v58.png",
-      "downloadURL": "sources/en.readcomicsonline-v58.aix",
+      "version": 59,
+      "iconURL": "icons/en.readcomicsonline-v59.png",
+      "downloadURL": "sources/en.readcomicsonline-v59.aix",
       "languages": [
         "en"
       ],
