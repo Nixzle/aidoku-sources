@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-12T07:06:14+00:00",
+  "generatedAt": "2026-12-13T05:37:43+00:00",
   "sourceCount": 118,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -701,14 +701,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 59,
-      "file": "sources/en.readcomicsonline-v59.aix",
+      "version": 60,
+      "file": "sources/en.readcomicsonline-v60.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "383b86177846e2132ac0acd4cbaa3b7fd322aa684b86d30113333cb3a831ed84",
+      "sha256": "b6aa5fc578038ad7de469c01720b17c429ede37f72fc40317eeecc523179e6f2",
       "upstreamVersion": 3,
-      "upstreamSha256": "438e98bb4db6e39d25e14b039e8bc8bce69c18c15d4c085ad9fbd9f9e84de691",
+      "upstreamSha256": "f53c1b2c6e183f7f425bc42011472e05bd6c4a28e7ca4a11a97a01962bd53354",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -875,12 +875,12 @@
     {
       "id": "en.toonkotsu",
       "name": "Toonkotsu",
-      "version": 2,
-      "file": "sources/en.toonkotsu-v2.aix",
+      "version": 3,
+      "file": "sources/en.toonkotsu-v3.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v2.aix",
-      "sha256": "5cc5360d6ab9a8a6dc4dc2f640c2a4589c84b5cce5a8143cb61be9dd958ea797"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v3.aix",
+      "sha256": "30d961287b792b170b9ca3bc6d07c98c5bbde06b8919377a81fb57fc85046c3a"
     },
     {
       "id": "en.toonx",

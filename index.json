@@ -875,9 +875,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 59,
-      "iconURL": "icons/en.readcomicsonline-v59.png",
-      "downloadURL": "sources/en.readcomicsonline-v59.aix",
+      "version": 60,
+      "iconURL": "icons/en.readcomicsonline-v60.png",
+      "downloadURL": "sources/en.readcomicsonline-v60.aix",
       "languages": [
         "en"
       ],
@@ -1096,9 +1096,9 @@
     {
       "id": "en.toonkotsu",
       "name": "Toonkotsu",
-      "version": 2,
-      "iconURL": "icons/en.toonkotsu-v2.png",
-      "downloadURL": "sources/en.toonkotsu-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.toonkotsu-v3.png",
+      "downloadURL": "sources/en.toonkotsu-v3.aix",
       "languages": [
         "en"
       ],
