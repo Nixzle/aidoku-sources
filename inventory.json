@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-13T05:37:43+00:00",
+  "generatedAt": "2026-12-14T05:05:51+00:00",
   "sourceCount": 118,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -381,12 +381,12 @@
     {
       "id": "en.lagoonscans",
       "name": "Lagoon Scans",
-      "version": 2,
-      "file": "sources/en.lagoonscans-v2.aix",
+      "version": 3,
+      "file": "sources/en.lagoonscans-v3.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.lagoonscans-v2.aix",
-      "sha256": "3d388a03fa3ec995bfcb36eb8c687b9192ecb76306bf4365df9e36d7b2b29111"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.lagoonscans-v3.aix",
+      "sha256": "7b4c027fe4964d6c928976715adedb57921cb371a6ab553c0bd1c9031c601623"
     },
     {
       "id": "en.lewdmanhwa",
@@ -631,12 +631,12 @@
     {
       "id": "en.mistscans",
       "name": "Mist Scans",
-      "version": 1,
-      "file": "sources/en.mistscans-v1.aix",
+      "version": 2,
+      "file": "sources/en.mistscans-v2.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.mistscans-v1.aix",
-      "sha256": "fa5adb3798a0ab45d0248196310d763001f4ab84fe9e888a2b237456d428af6f"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.mistscans-v2.aix",
+      "sha256": "c93b789f956dbeb3d826185fbb1be02512fd46833cedd81f8418e048f71c65b9"
     },
     {
       "id": "en.mkissa",
@@ -701,14 +701,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 60,
-      "file": "sources/en.readcomicsonline-v60.aix",
+      "version": 61,
+      "file": "sources/en.readcomicsonline-v61.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "b6aa5fc578038ad7de469c01720b17c429ede37f72fc40317eeecc523179e6f2",
+      "sha256": "64571444b23cd3154731ac71d3743e20a29f522c08cd573f1986c662dd3af986",
       "upstreamVersion": 3,
-      "upstreamSha256": "f53c1b2c6e183f7f425bc42011472e05bd6c4a28e7ca4a11a97a01962bd53354",
+      "upstreamSha256": "d55e27e1c6813951058ece74e91b806c33d18b224181432c7cc7972c3b56a1bd",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
