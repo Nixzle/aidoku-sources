@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-14T05:05:51+00:00",
+  "generatedAt": "2026-12-15T11:28:27+00:00",
   "sourceCount": 118,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -481,12 +481,12 @@
     {
       "id": "en.mangak",
       "name": "MangaK",
-      "version": 1,
-      "file": "sources/en.mangak-v1.aix",
+      "version": 2,
+      "file": "sources/en.mangak-v2.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.mangak-v1.aix",
-      "sha256": "2ba117b4dddaf992e8262f7611ebce1f19c687fcb4db11535d21228e243d9b79"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.mangak-v2.aix",
+      "sha256": "5820752615ae1f99d1437324577b7f92d7f3a66f9825684c7f0ed65510716c06"
     },
     {
       "id": "en.mangakakalot",
@@ -701,14 +701,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 61,
-      "file": "sources/en.readcomicsonline-v61.aix",
+      "version": 62,
+      "file": "sources/en.readcomicsonline-v62.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "64571444b23cd3154731ac71d3743e20a29f522c08cd573f1986c662dd3af986",
+      "sha256": "645a44cb710d993457710a06ed46f875aa3a972c6b44be745fe1d70b48e6b815",
       "upstreamVersion": 3,
-      "upstreamSha256": "d55e27e1c6813951058ece74e91b806c33d18b224181432c7cc7972c3b56a1bd",
+      "upstreamSha256": "f926cd50c67282526943f8c4dad970b077ea45953545f18b7847b8e0df0b8e46",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -865,22 +865,22 @@
     {
       "id": "en.toonilyme",
       "name": "ToonTop",
-      "version": 3,
-      "file": "sources/en.toonilyme-v3.aix",
+      "version": 4,
+      "file": "sources/en.toonilyme-v4.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonilyme-v3.aix",
-      "sha256": "b1aea3e4daf05d9fd2581722419a9de16713128568d4ec42b22a5495047d96da"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonilyme-v4.aix",
+      "sha256": "1f5447ed5214f048a4d7aaab6b697508519658e1474261362f6dcabe15e1c6dc"
     },
     {
       "id": "en.toonkotsu",
       "name": "Toonkotsu",
-      "version": 3,
-      "file": "sources/en.toonkotsu-v3.aix",
+      "version": 4,
+      "file": "sources/en.toonkotsu-v4.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v3.aix",
-      "sha256": "30d961287b792b170b9ca3bc6d07c98c5bbde06b8919377a81fb57fc85046c3a"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v4.aix",
+      "sha256": "47a9e794a18652d07a5d892d19ae508dad6ac3fe9a391bdd61d80b66b2cbfbbb"
     },
     {
       "id": "en.toonx",
