@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-15T11:28:27+00:00",
+  "generatedAt": "2026-12-16T22:12:54+00:00",
   "sourceCount": 118,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -651,12 +651,12 @@
     {
       "id": "en.novelarchive",
       "name": "Novel Archive",
-      "version": 2,
-      "file": "sources/en.novelarchive-v2.aix",
+      "version": 3,
+      "file": "sources/en.novelarchive-v3.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.novelarchive-v2.aix",
-      "sha256": "62afc6fc333163b3aa66a010f87df42d30d380cec606c54e72b0a6f1a81acc8d"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.novelarchive-v3.aix",
+      "sha256": "c70ca9dfdc590bee7b2aacdb31552c8760087fa5bfeddc500067b071ec815669"
     },
     {
       "id": "en.novelbuddy",
@@ -701,14 +701,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 62,
-      "file": "sources/en.readcomicsonline-v62.aix",
+      "version": 63,
+      "file": "sources/en.readcomicsonline-v63.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "645a44cb710d993457710a06ed46f875aa3a972c6b44be745fe1d70b48e6b815",
+      "sha256": "3c3aef7246ee8c3a6650b2fe44dc081cf8b5497843caacc88980663764fafc86",
       "upstreamVersion": 3,
-      "upstreamSha256": "f926cd50c67282526943f8c4dad970b077ea45953545f18b7847b8e0df0b8e46",
+      "upstreamSha256": "7d4f9abc275cdfa3200ba55922c42e3ff9d1fd6a8e1afcb1a3b3fa362d7d0bf3",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
