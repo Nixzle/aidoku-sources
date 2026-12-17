@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-16T22:12:54+00:00",
-  "sourceCount": 118,
+  "generatedAt": "2026-12-17T19:01:40+00:00",
+  "sourceCount": 117,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -287,16 +287,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.hentai2read-v3.aix",
       "sha256": "587c39664b5f431cdca832fdac32003891d1ea6b3d9e3a8a6fd7cc6391333e17"
-    },
-    {
-      "id": "en.hijalascans",
-      "name": "Hijala Scans",
-      "version": 1,
-      "file": "sources/en.hijalascans-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.hijalascans-v1.aix",
-      "sha256": "d1ea8fbb2280e0517fb4f607ddc9c1d8d40ad5f8c5fb3fc6330c5b4a749e96a0"
     },
     {
       "id": "en.hivescans",

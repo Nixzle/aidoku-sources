@@ -1,16 +1,16 @@
 # Aidoku Source Status
 
-Status last changed: 2026-12-16T06:58:47+00:00
+Status last changed: 2026-12-17T19:01:40+00:00
 
-Last website sweep: 2026-12-16T06:58:41+00:00
+Last website sweep: 2026-12-17T19:01:28+00:00
 Website reachability, package delivery and chapter reading are separate checks.
 [Public feed acceptance](https://github.com/Nixzle/aidoku-sources/actions/workflows/public-acceptance.yml) | [Functional source checks](https://github.com/Nixzle/aidoku-sources/actions/workflows/functional-smoke.yml)
 
-- Maintained: 118
+- Maintained: 117
 - Legacy-only: 44
 - Manually quarantined: 5
-- Automatically quarantined: 6
-- Degraded/under observation: 25
+- Automatically quarantined: 7
+- Degraded/under observation: 23
 
 ## Required source health
 
@@ -27,6 +27,7 @@ Website reachability, package delivery and chapter reading are separate checks.
 - **Qi Scans** (`en.qiscans`): The configured source domain does not currently resolve.
 - **ReadComicOnline** (`en.readcomiconline`): The original ReadComicOnline service has no live domain; use en.readcomicsonline instead. ([upstream issue](https://github.com/Aidoku-Community/sources/issues/639))
 - **en.grimscans** (`en.grimscans`): unreachable for 3 consecutive daily checks
+- **Hijala Scans** (`en.hijalascans`): unreachable for 3 consecutive daily checks
 - **Madokami** (`en.madokami`): unreachable for 3 consecutive daily checks
 - **en.mangasect** (`en.mangasect`): unreachable for 3 consecutive daily checks
 - **en.mangatx** (`en.mangatx`): unreachable for 3 consecutive daily checks
@@ -35,28 +36,26 @@ Website reachability, package delivery and chapter reading are separate checks.
 
 ## Under observation
 
-- **Armageddon** (`en.armageddon`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **Atsumaru** (`en.atsumaru`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00; protected as a required source
-- **BatCave** (`en.batcave`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **Chikari** (`en.chikari`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **Hijala Scans** (`en.hijalascans`): 2 failed sample(s); server_error; last probe 2026-12-16T06:58:41+00:00
-- **Kaizen Scan** (`en.kaizenscan`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **Ken Scans** (`en.kenscans`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **Luna Toons** (`en.lunatoons`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **Novel Archive** (`en.novelarchive`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **Nyx Scans** (`en.nyxscans`): 2 failed sample(s); http_error; last probe 2026-12-16T06:58:41+00:00
-- **Rage Scans** (`en.ragescans`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **Raven Scans** (`en.ravenscans`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **Read Comics Online** (`en.readcomicsonline`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00; protected as a required source
-- **Renascans** (`en.renascans`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **Rizz Fables** (`en.rizzfables`): 1 failed sample(s); server_error; last probe 2026-12-16T06:58:41+00:00
-- **ValirScans** (`en.valirscans`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **WebtoonXYZ** (`en.webtoonxyz`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **Weeb Central** (`en.weebcentral`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **Kagane** (`multi.kagane`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **MangaBall** (`multi.mangaball`): 0 failed sample(s); forbidden; last probe 2026-12-16T06:58:41+00:00
-- **MangaDot** (`multi.mangadotnet`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **MyReadingManga** (`multi.myreadingmanga`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **nhentai** (`multi.nhentai`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **OniSaga** (`multi.onisaga`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
-- **yaoi.me** (`multi.yaoime`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-16T06:58:41+00:00
+- **Armageddon** (`en.armageddon`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **Atsumaru** (`en.atsumaru`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00; protected as a required source
+- **BatCave** (`en.batcave`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **Chikari** (`en.chikari`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **Kaizen Scan** (`en.kaizenscan`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **Ken Scans** (`en.kenscans`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **Luna Toons** (`en.lunatoons`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **Novel Archive** (`en.novelarchive`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **Rage Scans** (`en.ragescans`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **Raven Scans** (`en.ravenscans`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **Read Comics Online** (`en.readcomicsonline`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00; protected as a required source
+- **Renascans** (`en.renascans`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **Rizz Fables** (`en.rizzfables`): 2 failed sample(s); server_error; last probe 2026-12-17T19:01:28+00:00
+- **ValirScans** (`en.valirscans`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **WebtoonXYZ** (`en.webtoonxyz`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **Weeb Central** (`en.weebcentral`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **Kagane** (`multi.kagane`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **MangaBall** (`multi.mangaball`): 0 failed sample(s); forbidden; last probe 2026-12-17T19:01:28+00:00
+- **MangaDot** (`multi.mangadotnet`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **MyReadingManga** (`multi.myreadingmanga`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **nhentai** (`multi.nhentai`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **OniSaga** (`multi.onisaga`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00
+- **yaoi.me** (`multi.yaoime`): 0 failed sample(s); cloudflare_protected; last probe 2026-12-17T19:01:28+00:00

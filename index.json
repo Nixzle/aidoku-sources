@@ -340,19 +340,6 @@
       "minAppVersion": "0.7.1"
     },
     {
-      "id": "en.hijalascans",
-      "name": "Hijala Scans",
-      "version": 1,
-      "iconURL": "icons/en.hijalascans-v1.png",
-      "downloadURL": "sources/en.hijalascans-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 0,
-      "baseURL": "https://en-hijala.com",
-      "minAppVersion": "0.8.3"
-    },
-    {
       "id": "en.hivescans",
       "name": "Hive Scans",
       "version": 3,
