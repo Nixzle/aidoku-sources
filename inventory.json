@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-17T19:01:40+00:00",
-  "sourceCount": 117,
+  "generatedAt": "2026-12-18T18:56:52+00:00",
+  "sourceCount": 116,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -731,16 +731,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.ritharscans-v1.aix",
       "sha256": "a66c5482f9546a47b8bccd03c7c8d729f395c866ad66baa95ff8a27238037e9a"
-    },
-    {
-      "id": "en.rizzfables",
-      "name": "Rizz Fables",
-      "version": 3,
-      "file": "sources/en.rizzfables-v3.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.rizzfables-v3.aix",
-      "sha256": "d9ec19382a83fe7fac179d776f01a787569a1594c9db6356797aa068928e3f5b"
     },
     {
       "id": "en.rokaricomics",
