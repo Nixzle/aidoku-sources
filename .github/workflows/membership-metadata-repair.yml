@@ -1,7 +1,7 @@
-name: Membership metadata repair candidate
+name: Membership metadata compatibility v5 (isolated test feed)
 on:
   push:
-    branches: [fix/optional-membership-metadata-20261220]
+    branches: [fix/optional-membership-v5-20261220]
     paths:
       - "source-fixes/optional_membership_metadata.py"
       - ".github/workflows/membership-metadata-repair.yml"
@@ -20,6 +20,8 @@ jobs:
   candidate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      package_sha: ${{ steps.package.outputs.package_sha }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -49,6 +51,7 @@ jobs:
       - name: Compile isolated candidate
         run: cargo build --locked --release --target wasm32-unknown-unknown --manifest-path "$SOURCE/Cargo.toml"
       - name: Validate package and preserve evidence
+        id: package
         run: |
           mkdir -p schema-candidate
           git -C donor-source diff > schema-candidate/upstream.patch
@@ -59,31 +62,160 @@ jobs:
           from scripts.update_sources import read_package
           source = Path(os.environ["SOURCE"])
           info = json.loads((source / "res/source.json").read_text())["info"]
-          assert (info["id"], info["version"]) == ("en.hentai2read", 4)
+          assert (info["id"], info["version"]) == ("en.hentai2read", 5)
           wasm = source / "target/wasm32-unknown-unknown/release/hentai2read.wasm"
-          package = Path("schema-candidate") / (info["id"] + "-v4.aix")
+          package = Path("schema-candidate") / (info["id"] + "-v5.aix")
           with zipfile.ZipFile(package, "w", zipfile.ZIP_DEFLATED) as archive:
               for item in sorted((source / "res").iterdir()):
                   if item.is_file():
                       archive.write(item, "Payload/" + item.name)
               archive.write(wasm, "Payload/main.wasm")
-          read_package(package.read_bytes(), info["id"], expected_id=info["id"], expected_version=4)
+          read_package(package.read_bytes(), info["id"], expected_id=info["id"], expected_version=5)
           receipt = {
               "sourceCommit": "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b",
               "candidateCommit": os.environ["GITHUB_SHA"],
               "id": info["id"],
-              "version": 4,
+              "version": 5,
               "packageSha256": hashlib.sha256(package.read_bytes()).hexdigest(),
               "wasmSha256": hashlib.sha256(wasm.read_bytes()).hexdigest(),
-              "acceptance": "Synthetic schema and lock tests only; device acceptance pending; not published",
+              "acceptance": "Synthetic schema and original explicit-lock tests passed; v4 device report: blanket false locks; v5 owner-device acceptance pending",
           }
           Path("schema-candidate/receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
           print(json.dumps(receipt, indent=2))
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as handle:
+              handle.write("package_sha=" + receipt["packageSha256"] + "\n")
           PY
       - name: Retain isolated candidate and receipts
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: membership-metadata-candidate
+          name: membership-metadata-candidate-v5
           path: schema-candidate
           if-no-files-found: error
           retention-days: 7
+  publish:
+    needs: candidate
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.13"
+      - name: Retrieve validated same-run v5 candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download "$GITHUB_RUN_ID" --repo Nixzle/aidoku-sources --name membership-metadata-candidate-v5 --dir "${RUNNER_TEMP}/metadata-v5"
+      - name: Advance the isolated test list and retain v4 for rollback
+        env:
+          CANDIDATE_DIR: ${{ runner.temp }}/metadata-v5
+          EXPECTED_SHA: ${{ needs.candidate.outputs.package_sha }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, zipfile
+          from pathlib import Path
+          from scripts.update_sources import read_package
+          source_id = "en.hentai2read"
+          src = Path(os.environ["CANDIDATE_DIR"])
+          dest = Path("metadata-repair")
+          name = source_id + "-v5.aix"
+          data = (src / name).read_bytes()
+          receipt = json.loads((src / "receipt.json").read_text())
+          sha = hashlib.sha256(data).hexdigest()
+          assert sha == receipt["packageSha256"] == os.environ["EXPECTED_SHA"]
+          assert receipt["candidateCommit"] == os.environ["GITHUB_SHA"]
+          assert receipt["sourceCommit"] == "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b"
+          _, icon = read_package(data, source_id, expected_id=source_id, expected_version=5)
+          with zipfile.ZipFile(src / name) as z:
+              info = json.loads(z.read("Payload/source.json"))["info"]
+              assert hashlib.sha256(z.read("Payload/main.wasm")).hexdigest() == receipt["wasmSha256"]
+          assert (info["id"], info["version"], info["contentRating"]) == (source_id, 5, 2)
+          primary = json.loads(Path("index.min.json").read_text())
+          assert next(s for s in primary["sources"] if s["id"] == source_id)["version"] == 3, "Production changed; reconcile."
+          previous = json.loads((dest / "index.min.json").read_text())
+          assert len(previous["sources"]) == 1 and (previous["sources"][0]["id"], previous["sources"][0]["version"]) == (source_id, 4)
+          old = dest / "sources" / (source_id + "-v4.aix")
+          assert hashlib.sha256(old.read_bytes()).hexdigest() == "51b069efa2b795c43f6295a478d65cd8b18044a2a9600812d2ced5b7713f3bbb"
+          for file, saved in [("receipt.json","receipt-v4.json"), ("upstream.patch","upstream-v4.patch"),
+                              ("inventory.json","inventory-v4.json"), ("CHECKSUMS.sha256","CHECKSUMS-v4.sha256")]:
+              target = dest / saved
+              assert not target.exists()
+              target.write_bytes((dest / file).read_bytes())
+          target = dest / "sources" / name
+          assert not target.exists()
+          target.write_bytes(data)
+          icon_name = source_id + "-v5.png"
+          (dest / "icons" / icon_name).write_bytes(icon)
+          row = dict(previous["sources"][0])
+          row.update(version=5, downloadURL="sources/" + name, iconURL="icons/" + icon_name)
+          feed = {"name": previous["name"], "sources": [row]}
+          (dest / "index.json").write_text(json.dumps(feed, indent=2) + "\n")
+          (dest / "index.min.json").write_text(json.dumps(feed, separators=(",", ":")) + "\n")
+          inventory = {"sourceCount": 1, "sources": [{"id": source_id, "version": 5, "file": "sources/" + name,
+            "sha256": sha, "wasmSha256": receipt["wasmSha256"], "sourceCommit": receipt["candidateCommit"],
+            "provenanceURL": "https://github.com/Nixzle/aidoku-sources/blob/" + receipt["candidateCommit"] + "/source-fixes/optional_membership_metadata.py",
+            "acceptance": "Synthetic parser/explicit lock checks passed; v5 iPhone verification pending; opt-in test feed only"}]}
+          (dest / "inventory.json").write_text(json.dumps(inventory, indent=2) + "\n")
+          (dest / "CHECKSUMS.sha256").write_text(sha + "  sources/" + name + "\n")
+          (dest / "receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          (dest / "upstream.patch").write_bytes((src / "upstream.patch").read_bytes())
+          print("v5 test feed prepared; exact v4 artifact and receipts retained; main source list unchanged.")
+          PY
+          python scripts/validate_catalog.py
+          git diff --check -- metadata-repair ':!metadata-repair/upstream.patch' ':!metadata-repair/upstream-v4.patch'
+      - name: Commit only test-feed files
+        run: |
+          set -euo pipefail
+          git add -- metadata-repair
+          test -n "$(git diff --cached --name-only)"
+          if git diff --cached --name-only | grep -v '^metadata-repair/'; then echo 'Unexpected staged path'; exit 1; fi
+          git diff --cached --check -- metadata-repair ':!metadata-repair/upstream.patch' ':!metadata-repair/upstream-v4.patch'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "test: update isolated metadata repair to v5; preserve explicit membership flags"
+          git fetch origin main
+          git rebase origin/main
+          python scripts/validate_catalog.py
+          git push origin HEAD:main
+  public-delivery:
+    needs: [candidate, publish]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify deployed v5 test feed and its exact bytes
+        env:
+          EXPECTED_SHA: ${{ needs.candidate.outputs.package_sha }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, time, urllib.request
+          from urllib.parse import urljoin
+          root = 'https://nixzle.github.io/aidoku-sources/'
+          for attempt in range(30):
+              try:
+                  def fetch(url):
+                      request = urllib.request.Request(url, headers={'Cache-Control': 'no-cache'})
+                      with urllib.request.urlopen(request, timeout=12) as response:
+                          assert response.status == 200
+                          return response.read(2_000_000)
+                  main = json.loads(fetch(root + 'index.min.json'))
+                  assert next(s for s in main['sources'] if s['id'] == 'en.hentai2read')['version'] == 3
+                  url = root + 'metadata-repair/index.min.json'
+                  feed = json.loads(fetch(url))
+                  assert len(feed['sources']) == 1
+                  entry = feed['sources'][0]
+                  assert (entry['id'], entry['version'], entry['contentRating']) == ('en.hentai2read', 5, 2)
+                  package = fetch(urljoin(url, entry['downloadURL']))
+                  assert hashlib.sha256(package).hexdigest() == os.environ['EXPECTED_SHA']
+                  print('PASS: deployed v5 test package verified; normal feed preserved.')
+                  break
+              except Exception as error:
+                  print(f'Attempt {attempt + 1}: {type(error).__name__}: {error}', flush=True)
+                  time.sleep(10)
+          else:
+              raise RuntimeError('Pages delivery not verified.')
+          PY
