@@ -1,0 +1,89 @@
+name: Membership metadata repair candidate
+on:
+  push:
+    branches: [fix/optional-membership-metadata-20261220]
+    paths:
+      - "source-fixes/optional_membership_metadata.py"
+      - ".github/workflows/membership-metadata-repair.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: membership-metadata-repair-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  SOURCE: donor-source/sources/en.hentai2read
+  CARGO_BUILD_JOBS: "2"
+  RUST_TOOLCHAIN: "1.98.1"
+  RUST_FONTCONFIG_DLOPEN: "on"
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Aidoku-Community/sources
+          ref: 5bdc0f65862097aa8d07292484f4fe5b90ce7e1b
+          path: donor-source
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.13"
+      - name: Apply exact metadata-only patch
+        run: |
+          test "$(git -C donor-source rev-parse HEAD)" = "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b"
+          python source-fixes/optional_membership_metadata.py "$SOURCE"
+          git -C donor-source diff --check
+          git -C donor-source diff --stat
+          test "$(git -C donor-source diff --name-only | sort)" = "$(printf '%s\n' sources/en.hentai2read/res/source.json sources/en.hentai2read/src/models.rs)"
+      - name: Prepare pinned Rust and target
+        run: |
+          rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --target wasm32-unknown-unknown
+          rustup default "$RUST_TOOLCHAIN"
+      - name: Verify real parser using synthetic fixtures only
+        run: cargo test --locked --manifest-path "$SOURCE/Cargo.toml" membership_schema_regression -- --nocapture
+      - name: Compile isolated candidate
+        run: cargo build --locked --release --target wasm32-unknown-unknown --manifest-path "$SOURCE/Cargo.toml"
+      - name: Validate package and preserve evidence
+        run: |
+          mkdir -p schema-candidate
+          git -C donor-source diff > schema-candidate/upstream.patch
+          cp donor-source/LICENSE-MIT donor-source/LICENSE-APACHE schema-candidate/
+          python - <<'PY'
+          import hashlib, json, os, zipfile
+          from pathlib import Path
+          from scripts.update_sources import read_package
+          source = Path(os.environ["SOURCE"])
+          info = json.loads((source / "res/source.json").read_text())["info"]
+          assert (info["id"], info["version"]) == ("en.hentai2read", 4)
+          wasm = source / "target/wasm32-unknown-unknown/release/hentai2read.wasm"
+          package = Path("schema-candidate") / (info["id"] + "-v4.aix")
+          with zipfile.ZipFile(package, "w", zipfile.ZIP_DEFLATED) as archive:
+              for item in sorted((source / "res").iterdir()):
+                  if item.is_file():
+                      archive.write(item, "Payload/" + item.name)
+              archive.write(wasm, "Payload/main.wasm")
+          read_package(package.read_bytes(), info["id"], expected_id=info["id"], expected_version=4)
+          receipt = {
+              "sourceCommit": "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b",
+              "candidateCommit": os.environ["GITHUB_SHA"],
+              "id": info["id"],
+              "version": 4,
+              "packageSha256": hashlib.sha256(package.read_bytes()).hexdigest(),
+              "wasmSha256": hashlib.sha256(wasm.read_bytes()).hexdigest(),
+              "acceptance": "Synthetic schema and lock tests only; device acceptance pending; not published",
+          }
+          Path("schema-candidate/receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          print(json.dumps(receipt, indent=2))
+          PY
+      - name: Retain isolated candidate and receipts
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: membership-metadata-candidate
+          path: schema-candidate
+          if-no-files-found: error
+          retention-days: 7
