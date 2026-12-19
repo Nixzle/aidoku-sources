@@ -1,9 +1,9 @@
 {
   "sourceCommit": "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b",
-  "candidateCommit": "46e358ce47840cab431e4cb9ea7a4d41ba34b898",
+  "candidateCommit": "66d8c724d1d4e8834048a9b01e4457cf30ebe173",
   "id": "en.hentai2read",
-  "version": 4,
-  "packageSha256": "51b069efa2b795c43f6295a478d65cd8b18044a2a9600812d2ced5b7713f3bbb",
-  "wasmSha256": "d2d63c4cd04c0ece8fdf803167070f136d2bade1c3f6fde2e6f5d32a511b59a9",
-  "acceptance": "Synthetic schema and lock tests only; device acceptance pending; not published"
+  "version": 5,
+  "packageSha256": "643358607c131db7299a921da0c98e3bd4e9136f22e546ef880b3d94ebb2e24e",
+  "wasmSha256": "10ff1c9bf1b4c9e5c323b1d0d13fb535ceb9e09c0d767b9bcacfd03d9ce907ee",
+  "acceptance": "Synthetic schema and original explicit-lock tests passed; v4 device report: blanket false locks; v5 owner-device acceptance pending"
 }

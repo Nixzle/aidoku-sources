@@ -1,5 +1,5 @@
 diff --git a/sources/en.hentai2read/res/source.json b/sources/en.hentai2read/res/source.json
-index 208b91f..19e7f89 100644
+index 208b91f..c67d65d 100644
 --- a/sources/en.hentai2read/res/source.json
 +++ b/sources/en.hentai2read/res/source.json
 @@ -2,7 +2,7 @@
@@ -7,12 +7,12 @@ index 208b91f..19e7f89 100644
  		"id": "en.hentai2read",
  		"name": "Hentai2Read",
 -		"version": 3,
-+		"version": 4,
++		"version": 5,
  		"url": "https://hentai2read.com",
  		"contentRating": 2,
  		"languages": [
 diff --git a/sources/en.hentai2read/src/models.rs b/sources/en.hentai2read/src/models.rs
-index 69b2714..86e5324 100644
+index 69b2714..b63b2ae 100644
 --- a/sources/en.hentai2read/src/models.rs
 +++ b/sources/en.hentai2read/src/models.rs
 @@ -128,7 +128,9 @@ pub struct BookChapter {
@@ -20,7 +20,7 @@ index 69b2714..86e5324 100644
  	pub url: String,
  	pub date: Option<String>,
 -	pub is_members: bool,
-+	/// Missing access metadata must not imply unrestricted access.
++	/// Omitted markers do not assert a membership restriction; explicit true is locked.
 +	#[serde(default)]
 +	pub is_members: Option<bool>,
  }
@@ -35,14 +35,15 @@ index 69b2714..86e5324 100644
  			key,
  			..Default::default()
  		}
-@@ -309,3 +311,43 @@ pub fn is_tag_page(url: &str) -> bool {
+@@ -309,3 +311,44 @@ pub fn is_tag_page(url: &str) -> bool {
  			.chars()
  			.all(|char| char.is_alphanumeric() || char == '-')
  }
 +
-+/// Preserve explicit membership flags; unknown status must remain restricted.
++/// Match the sparse membership marker convention observed in independent readers.
++/// Preserve an explicit membership restriction; do not alter server-side access.
 +fn membership_locked(is_members: Option<bool>) -> bool {
-+    is_members.unwrap_or(true)
++    is_members.unwrap_or(false)
 +}
 +
 +#[cfg(test)]
@@ -50,14 +51,14 @@ index 69b2714..86e5324 100644
 +    use super::{BookChapter, membership_locked};
 +
 +    #[test]
-+    fn absent_or_null_membership_is_locked_and_preserves_chapter_identity() {
++    fn absent_or_null_membership_does_not_create_a_false_lock_and_preserves_identity() {
 +        for fixture in [
 +            r#"{"number":"1","url":"/fixture/chapter-1"}"#,
 +            r#"{"number":"1","url":"/fixture/chapter-1","isMembers":null}"#,
 +        ] {
 +            let item: BookChapter = serde_json::from_str(fixture).unwrap();
 +            assert!(item.is_members.is_none());
-+            assert!(membership_locked(item.is_members));
++            assert!(!membership_locked(item.is_members));
 +            assert_eq!(item.url, "/fixture/chapter-1");
 +        }
 +    }

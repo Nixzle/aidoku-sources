@@ -1,0 +1,81 @@
+diff --git a/sources/en.hentai2read/res/source.json b/sources/en.hentai2read/res/source.json
+index 208b91f..19e7f89 100644
+--- a/sources/en.hentai2read/res/source.json
++++ b/sources/en.hentai2read/res/source.json
+@@ -2,7 +2,7 @@
+ 	"info": {
+ 		"id": "en.hentai2read",
+ 		"name": "Hentai2Read",
+-		"version": 3,
++		"version": 4,
+ 		"url": "https://hentai2read.com",
+ 		"contentRating": 2,
+ 		"languages": [
+diff --git a/sources/en.hentai2read/src/models.rs b/sources/en.hentai2read/src/models.rs
+index 69b2714..86e5324 100644
+--- a/sources/en.hentai2read/src/models.rs
++++ b/sources/en.hentai2read/src/models.rs
+@@ -128,7 +128,9 @@ pub struct BookChapter {
+ 	pub title: Option<String>,
+ 	pub url: String,
+ 	pub date: Option<String>,
+-	pub is_members: bool,
++	/// Missing access metadata must not imply unrestricted access.
++	#[serde(default)]
++	pub is_members: Option<bool>,
+ }
+ 
+ fn escape_markdown(text: &str) -> String {
+@@ -267,7 +269,7 @@ impl BookChapter {
+ 				// Dates have no time, so parse them as local days to avoid showing the previous day.
+ 				parse_date_with_options(date, "MMM d, yyyy", "en_US_POSIX", "current")
+ 			}),
+-			locked: self.is_members,
++			locked: membership_locked(self.is_members),
+ 			key,
+ 			..Default::default()
+ 		}
+@@ -309,3 +311,43 @@ pub fn is_tag_page(url: &str) -> bool {
+ 			.chars()
+ 			.all(|char| char.is_alphanumeric() || char == '-')
+ }
++
++/// Preserve explicit membership flags; unknown status must remain restricted.
++fn membership_locked(is_members: Option<bool>) -> bool {
++    is_members.unwrap_or(true)
++}
++
++#[cfg(test)]
++mod membership_schema_regression {
++    use super::{BookChapter, membership_locked};
++
++    #[test]
++    fn absent_or_null_membership_is_locked_and_preserves_chapter_identity() {
++        for fixture in [
++            r#"{"number":"1","url":"/fixture/chapter-1"}"#,
++            r#"{"number":"1","url":"/fixture/chapter-1","isMembers":null}"#,
++        ] {
++            let item: BookChapter = serde_json::from_str(fixture).unwrap();
++            assert!(item.is_members.is_none());
++            assert!(membership_locked(item.is_members));
++            assert_eq!(item.url, "/fixture/chapter-1");
++        }
++    }
++
++    #[test]
++    fn explicit_membership_flags_keep_original_lock_semantics() {
++        for (fixture, expected) in [
++            (r#"{"number":"1","url":"/fixture/chapter-1","isMembers":true}"#, true),
++            (r#"{"number":"1","url":"/fixture/chapter-1","isMembers":false}"#, false),
++        ] {
++            let item: BookChapter = serde_json::from_str(fixture).unwrap();
++            assert_eq!(membership_locked(item.is_members), expected);
++        }
++    }
++
++    #[test]
++    fn incompatible_membership_type_is_not_silently_accepted() {
++        let fixture = r#"{"number":"1","url":"/fixture/chapter-1","isMembers":"false"}"#;
++        assert!(serde_json::from_str::<BookChapter>(fixture).is_err());
++    }
++}

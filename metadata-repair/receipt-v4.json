@@ -1,0 +1,9 @@
+{
+  "sourceCommit": "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b",
+  "candidateCommit": "46e358ce47840cab431e4cb9ea7a4d41ba34b898",
+  "id": "en.hentai2read",
+  "version": 4,
+  "packageSha256": "51b069efa2b795c43f6295a478d65cd8b18044a2a9600812d2ced5b7713f3bbb",
+  "wasmSha256": "d2d63c4cd04c0ece8fdf803167070f136d2bade1c3f6fde2e6f5d32a511b59a9",
+  "acceptance": "Synthetic schema and lock tests only; device acceptance pending; not published"
+}
