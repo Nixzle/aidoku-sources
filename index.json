@@ -158,11 +158,24 @@
       "minAppVersion": "0.7.1"
     },
     {
+      "id": "en.desirescans",
+      "name": "DesireScans",
+      "version": 1,
+      "iconURL": "icons/en.desirescans-v1.png",
+      "downloadURL": "sources/en.desirescans-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://desirescans.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.divascans",
       "name": "DivaScans",
-      "version": 1,
-      "iconURL": "icons/en.divascans-v1.png",
-      "downloadURL": "sources/en.divascans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.divascans-v2.png",
+      "downloadURL": "sources/en.divascans-v2.aix",
       "languages": [
         "en"
       ],
@@ -173,9 +186,9 @@
     {
       "id": "en.drakescans",
       "name": "Drake Scans",
-      "version": 3,
-      "iconURL": "icons/en.drakescans-v3.png",
-      "downloadURL": "sources/en.drakescans-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.drakescans-v4.png",
+      "downloadURL": "sources/en.drakescans-v4.aix",
       "languages": [
         "en"
       ],
@@ -199,9 +212,9 @@
     {
       "id": "en.elftoon",
       "name": "Elf Toon",
-      "version": 4,
-      "iconURL": "icons/en.elftoon-v4.png",
-      "downloadURL": "sources/en.elftoon-v4.aix",
+      "version": 5,
+      "iconURL": "icons/en.elftoon-v5.png",
+      "downloadURL": "sources/en.elftoon-v5.aix",
       "languages": [
         "en"
       ],
@@ -368,9 +381,9 @@
     {
       "id": "en.kaynscans",
       "name": "Kayn Scans",
-      "version": 1,
-      "iconURL": "icons/en.kaynscans-v1.png",
-      "downloadURL": "sources/en.kaynscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.kaynscans-v2.png",
+      "downloadURL": "sources/en.kaynscans-v2.aix",
       "languages": [
         "en"
       ],
@@ -481,6 +494,19 @@
       "contentRating": 2,
       "baseURL": "https://lunatoons.net",
       "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.madaradex",
+      "name": "MadaraDex",
+      "version": 1,
+      "iconURL": "icons/en.madaradex-v1.png",
+      "downloadURL": "sources/en.madaradex-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://madaradex.org",
+      "minAppVersion": "0.8.4"
     },
     {
       "id": "en.madarascans",
@@ -821,6 +847,19 @@
       "minAppVersion": "0.8.3"
     },
     {
+      "id": "en.noveldex",
+      "name": "NovelDex",
+      "version": 1,
+      "iconURL": "icons/en.noveldex-v1.png",
+      "downloadURL": "sources/en.noveldex-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 2,
+      "baseURL": "https://noveldex.io",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.nyxscans",
       "name": "Nyx Scans",
       "version": 2,
@@ -862,9 +901,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 63,
-      "iconURL": "icons/en.readcomicsonline-v63.png",
-      "downloadURL": "sources/en.readcomicsonline-v63.aix",
+      "version": 64,
+      "iconURL": "icons/en.readcomicsonline-v64.png",
+      "downloadURL": "sources/en.readcomicsonline-v64.aix",
       "languages": [
         "en"
       ],
@@ -1122,9 +1161,9 @@
     {
       "id": "en.valirscans",
       "name": "ValirScans",
-      "version": 1,
-      "iconURL": "icons/en.valirscans-v1.png",
-      "downloadURL": "sources/en.valirscans-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.valirscans-v2.png",
+      "downloadURL": "sources/en.valirscans-v2.aix",
       "languages": [
         "en"
       ],
@@ -1564,9 +1603,9 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 8,
-      "iconURL": "icons/multi.mangafire-v8.png",
-      "downloadURL": "sources/multi.mangafire-v8.aix",
+      "version": 9,
+      "iconURL": "icons/multi.mangafire-v9.png",
+      "downloadURL": "sources/multi.mangafire-v9.aix",
       "languages": [
         "en",
         "es",
