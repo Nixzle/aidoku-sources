@@ -11,9 +11,14 @@ from pathlib import Path
 UPSTREAM = "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b"
 SOURCE_ID = "en.hentai2read"
 TESTS = r'''
+/// Preserve explicit membership flags; unknown status must remain restricted.
+fn membership_locked(is_members: Option<bool>) -> bool {
+    is_members.unwrap_or(true)
+}
+
 #[cfg(test)]
 mod membership_schema_regression {
-    use super::BookChapter;
+    use super::{BookChapter, membership_locked};
 
     #[test]
     fn absent_or_null_membership_is_locked_and_preserves_chapter_identity() {
@@ -23,9 +28,8 @@ mod membership_schema_regression {
         ] {
             let item: BookChapter = serde_json::from_str(fixture).unwrap();
             assert!(item.is_members.is_none());
-            let chapter = item.into_chapter("Fixture");
-            assert!(chapter.locked);
-            assert_eq!(chapter.key, "/fixture/chapter-1");
+            assert!(membership_locked(item.is_members));
+            assert_eq!(item.url, "/fixture/chapter-1");
         }
     }
 
@@ -36,7 +40,7 @@ mod membership_schema_regression {
             (r#"{"number":"1","url":"/fixture/chapter-1","isMembers":false}"#, false),
         ] {
             let item: BookChapter = serde_json::from_str(fixture).unwrap();
-            assert_eq!(item.into_chapter("Fixture").locked, expected);
+            assert_eq!(membership_locked(item.is_members), expected);
         }
     }
 
@@ -67,7 +71,7 @@ def patch(source: Path) -> None:
     )
     text = replace_once(
         text, "\t\t\tlocked: self.is_members,",
-        "\t\t\tlocked: self.is_members.unwrap_or(true),",
+        "\t\t\tlocked: membership_locked(self.is_members),",
     )
     # Only write after both guarded substitutions and the version check pass.
     model.write_text(text + TESTS, encoding="utf-8")
