@@ -86,7 +86,9 @@ jobs:
           if git diff --cached --name-only | grep -v '^metadata-repair/'; then
             echo 'Unexpected staged path'; exit 1
           fi
-          git diff --cached --check
+          # The exact upstream license and unified diff are immutable evidence;
+          # patch context and upstream license whitespace are intentional.
+          git diff --cached --check -- metadata-repair ':!metadata-repair/LICENSE-MIT' ':!metadata-repair/LICENSE-APACHE' ':!metadata-repair/upstream.patch'
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "test: publish isolated v4 metadata-repair candidate (device confirmation pending)"
