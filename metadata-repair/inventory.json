@@ -1,0 +1,15 @@
+{
+  "sourceCount": 1,
+  "sources": [
+    {
+      "id": "en.hentai2read",
+      "version": 4,
+      "file": "sources/en.hentai2read-v4.aix",
+      "sha256": "51b069efa2b795c43f6295a478d65cd8b18044a2a9600812d2ced5b7713f3bbb",
+      "wasmSha256": "d2d63c4cd04c0ece8fdf803167070f136d2bade1c3f6fde2e6f5d32a511b59a9",
+      "sourceCommit": "46e358ce47840cab431e4cb9ea7a4d41ba34b898",
+      "provenanceURL": "https://github.com/Nixzle/aidoku-sources/blob/46e358ce47840cab431e4cb9ea7a4d41ba34b898/source-fixes/optional_membership_metadata.py",
+      "acceptance": "Synthetic parser and lock regressions passed; device verification pending; opt-in only"
+    }
+  ]
+}
