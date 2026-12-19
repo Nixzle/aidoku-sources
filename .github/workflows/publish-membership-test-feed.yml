@@ -1,0 +1,133 @@
+name: Publish isolated metadata-repair test feed
+on:
+  push:
+    branches: [fix/optional-membership-metadata-20261220]
+    paths: [".github/workflows/publish-membership-test-feed.yml"]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: publish-isolated-metadata-repair-test
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.13"
+      - name: Retrieve exact previously qualified build artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 50554561138 --repo Nixzle/aidoku-sources --name membership-metadata-candidate --dir "${RUNNER_TEMP}/metadata-candidate"
+      - name: Construct opt-in source list with strict byte and identity validation
+        env:
+          CANDIDATE_DIR: ${{ runner.temp }}/metadata-candidate
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, zipfile
+          from pathlib import Path
+          from scripts.update_sources import read_package
+          src = Path(os.environ["CANDIDATE_DIR"])
+          dest = Path("metadata-repair")
+          name = "en.hentai2read-v4.aix"
+          data = (src / name).read_bytes()
+          receipt = json.loads((src / "receipt.json").read_text())
+          sha = hashlib.sha256(data).hexdigest()
+          assert sha == receipt["packageSha256"] == "51b069efa2b795c43f6295a478d65cd8b18044a2a9600812d2ced5b7713f3bbb"
+          assert receipt["candidateCommit"] == "46e358ce47840cab431e4cb9ea7a4d41ba34b898"
+          assert receipt["sourceCommit"] == "5bdc0f65862097aa8d07292484f4fe5b90ce7e1b"
+          _, icon = read_package(data, "en.hentai2read", expected_id="en.hentai2read", expected_version=4)
+          with zipfile.ZipFile(src / name) as z:
+              info = json.loads(z.read("Payload/source.json"))["info"]
+              assert hashlib.sha256(z.read("Payload/main.wasm")).hexdigest() == receipt["wasmSha256"]
+          assert info["contentRating"] == 2 and info["id"] == "en.hentai2read" and info["version"] == 4
+          primary = json.loads(Path("index.min.json").read_text())
+          existing = next(s for s in primary["sources"] if s["id"] == info["id"])
+          assert existing["version"] == 3, "Production has changed; stop and reconcile before publishing."
+          assert not (dest / "index.min.json").exists(), "Test feed already exists; reconcile rather than overwrite."
+          (dest / "sources").mkdir(parents=True)
+          (dest / "icons").mkdir()
+          (dest / "sources" / name).write_bytes(data)
+          icon_name = "en.hentai2read-v4.png"
+          (dest / "icons" / icon_name).write_bytes(icon)
+          entry = {"id": info["id"], "name": info["name"], "version": 4,
+                   "downloadURL": "sources/" + name, "iconURL": "icons/" + icon_name,
+                   "languages": info["languages"], "baseURL": info["url"],
+                   "contentRating": info["contentRating"], "minAppVersion": info["minAppVersion"]}
+          feed = {"name": "Nixzle Metadata Repair Test (device verification pending)", "sources": [entry]}
+          (dest / "index.json").write_text(json.dumps(feed, indent=2) + "\n")
+          (dest / "index.min.json").write_text(json.dumps(feed, separators=(",", ":")) + "\n")
+          (dest / "inventory.json").write_text(json.dumps({"sourceCount": 1, "sources": [{
+              "id": info["id"], "version": 4, "file": "sources/" + name,
+              "sha256": sha, "wasmSha256": receipt["wasmSha256"],
+              "sourceCommit": receipt["candidateCommit"],
+              "provenanceURL": "https://github.com/Nixzle/aidoku-sources/blob/46e358ce47840cab431e4cb9ea7a4d41ba34b898/source-fixes/optional_membership_metadata.py",
+              "acceptance": "Synthetic parser and lock regressions passed; device verification pending; opt-in only"}]}, indent=2) + "\n")
+          (dest / "CHECKSUMS.sha256").write_text(sha + "  sources/" + name + "\n")
+          (dest / "receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          for file in ("LICENSE-MIT", "LICENSE-APACHE", "upstream.patch"):
+              (dest / file).write_bytes((src / file).read_bytes())
+          print("Qualified artifact, original source ID, original content rating, and immutable package digest preserved.")
+          PY
+          python scripts/validate_catalog.py
+          git diff --check
+      - name: Commit only the isolated test feed
+        run: |
+          set -euo pipefail
+          git add -- metadata-repair
+          test -n "$(git diff --cached --name-only)"
+          if git diff --cached --name-only | grep -v '^metadata-repair/'; then
+            echo 'Unexpected staged path'; exit 1
+          fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "test: publish isolated v4 metadata-repair candidate (device confirmation pending)"
+          git fetch origin main
+          git rebase origin/main
+          python scripts/validate_catalog.py
+          git push origin HEAD:main
+  public-delivery:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify deployed opt-in feed and immutable candidate bytes
+        run: |
+          python - <<'PY'
+          import hashlib, json, time, urllib.request
+          from urllib.parse import urljoin
+          root = 'https://nixzle.github.io/aidoku-sources/'
+          last_error = None
+          for attempt in range(30):
+              try:
+                  def fetch(url):
+                      request = urllib.request.Request(url, headers={'Cache-Control': 'no-cache'})
+                      with urllib.request.urlopen(request, timeout=12) as response:
+                          assert response.status == 200
+                          return response.read(2_000_000)
+                  live_main = json.loads(fetch(root + 'index.min.json'))
+                  assert next(s for s in live_main['sources'] if s['id'] == 'en.hentai2read')['version'] == 3
+                  feed_url = root + 'metadata-repair/index.min.json'
+                  feed = json.loads(fetch(feed_url))
+                  assert len(feed['sources']) == 1
+                  source = feed['sources'][0]
+                  assert (source['id'], source['version'], source['contentRating']) == ('en.hentai2read', 4, 2)
+                  package = fetch(urljoin(feed_url, source['downloadURL']))
+                  assert hashlib.sha256(package).hexdigest() == '51b069efa2b795c43f6295a478d65cd8b18044a2a9600812d2ced5b7713f3bbb'
+                  print('PASS: isolated source list and package served correctly; production feed untouched.')
+                  break
+              except Exception as error:
+                  last_error = error
+                  print(f'Attempt {attempt + 1}: {type(error).__name__}: {error}', flush=True)
+                  time.sleep(10)
+          else:
+              raise RuntimeError(f'Pages delivery not verified: {last_error}')
+          PY
