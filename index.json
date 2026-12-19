@@ -901,9 +901,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 64,
-      "iconURL": "icons/en.readcomicsonline-v64.png",
-      "downloadURL": "sources/en.readcomicsonline-v64.aix",
+      "version": 65,
+      "iconURL": "icons/en.readcomicsonline-v65.png",
+      "downloadURL": "sources/en.readcomicsonline-v65.aix",
       "languages": [
         "en"
       ],
@@ -1603,9 +1603,9 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 9,
-      "iconURL": "icons/multi.mangafire-v9.png",
-      "downloadURL": "sources/multi.mangafire-v9.aix",
+      "version": 10,
+      "iconURL": "icons/multi.mangafire-v10.png",
+      "downloadURL": "sources/multi.mangafire-v10.aix",
       "languages": [
         "en",
         "es",

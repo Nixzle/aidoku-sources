@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-19T18:28:51+00:00",
+  "generatedAt": "2026-12-19T23:25:48+00:00",
   "sourceCount": 119,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -721,14 +721,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 64,
-      "file": "sources/en.readcomicsonline-v64.aix",
+      "version": 65,
+      "file": "sources/en.readcomicsonline-v65.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "dfd85864817fdbfe3ef7d4408964775f53878a174c1e7b32178704e5d1ffe84d",
+      "sha256": "aa21c2e81805fbe51162566cd627daa7c604b24a00d04db81917baeffd64a52e",
       "upstreamVersion": 3,
-      "upstreamSha256": "6ed40d7229447ca62416f69d9c98d0a30a2dceb5523e35da8304a6d195711aa5",
+      "upstreamSha256": "9c7d47fee897fa7613768127585f63d20e8af71bd4f9d5300e146b88530455dc",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -1125,12 +1125,12 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 9,
-      "file": "sources/multi.mangafire-v9.aix",
+      "version": 10,
+      "file": "sources/multi.mangafire-v10.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v9.aix",
-      "sha256": "a7c2871164f054d3be0fc7b9e4c587100c99cfec97a0e86e97af182959432406"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v10.aix",
+      "sha256": "0e09f9736bb03adf9d6e96839515b376a02607a06e021447fa28934211302a6c"
     },
     {
       "id": "multi.mangaplus",
