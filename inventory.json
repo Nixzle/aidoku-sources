@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-19T23:25:48+00:00",
-  "sourceCount": 119,
+  "generatedAt": "2026-12-20T18:26:26+00:00",
+  "sourceCount": 114,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -389,16 +389,6 @@
       "sha256": "7b4c027fe4964d6c928976715adedb57921cb371a6ab553c0bd1c9031c601623"
     },
     {
-      "id": "en.lewdmanhwa",
-      "name": "LewdManhwa",
-      "version": 1,
-      "file": "sources/en.lewdmanhwa-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.lewdmanhwa-v1.aix",
-      "sha256": "d74c71abb33e100bdbb4f87c14d652dc69bf69d2801313b4163ad691c23ebd98"
-    },
-    {
       "id": "en.lunatoons",
       "name": "Luna Toons",
       "version": 1,
@@ -689,16 +679,6 @@
       "sha256": "7eb921b33d8e552356dbf9e320a4d15f145263a7cea3e86ab42506d6ed148073"
     },
     {
-      "id": "en.nyxscans",
-      "name": "Nyx Scans",
-      "version": 2,
-      "file": "sources/en.nyxscans-v2.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.nyxscans-v2.aix",
-      "sha256": "97fd00d4d0b39438b119424cb1f1743af3abf3d338200c68bc31f4b3282d0a73"
-    },
-    {
       "id": "en.ragescans",
       "name": "Rage Scans",
       "version": 2,
@@ -893,26 +873,6 @@
       "sha256": "47a9e794a18652d07a5d892d19ae508dad6ac3fe9a391bdd61d80b66b2cbfbbb"
     },
     {
-      "id": "en.toonx",
-      "name": "Toonx",
-      "version": 1,
-      "file": "sources/en.toonx-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonx-v1.aix",
-      "sha256": "ace506b3e1b467670dcde5ba770a2110e539dfd30cd66edccfdc88da55bc31bc"
-    },
-    {
-      "id": "en.toonz",
-      "name": "Toonz",
-      "version": 1,
-      "file": "sources/en.toonz-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonz-v1.aix",
-      "sha256": "4123be9cac64b542777ef01806f2e7b122969bb0e228d6a59d9c1e8c59ff5c51"
-    },
-    {
       "id": "en.tritiniascans",
       "name": "Tritinia Scans",
       "version": 1,
@@ -971,16 +931,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.webnex-v1.aix",
       "sha256": "edcd399034ab55902cc7ab4bfb02a85007b7987e26afdd37e85467f54b1754d4"
-    },
-    {
-      "id": "en.webtoonclub",
-      "name": "WebtoonClub",
-      "version": 1,
-      "file": "sources/en.webtoonclub-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.webtoonclub-v1.aix",
-      "sha256": "f6c592628df349dc9bce5e1cbb54ff356c7ff405d72807695df8aab587cee62a"
     },
     {
       "id": "en.webtoonxyz",
