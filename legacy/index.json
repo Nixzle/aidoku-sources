@@ -278,18 +278,6 @@
       "baseURL": "https://www.nightcomic.com"
     },
     {
-      "id": "en.novelfull",
-      "name": "Novel Full",
-      "version": 7,
-      "iconURL": "icons/en.novelfull-v7.png",
-      "downloadURL": "sources/en.novelfull-v7.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://novelfull.net"
-    },
-    {
       "id": "en.novelmic",
       "name": "NovelMic",
       "version": 1,

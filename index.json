@@ -82,9 +82,9 @@
     {
       "id": "en.batcave",
       "name": "BatCave",
-      "version": 3,
-      "iconURL": "icons/en.batcave-v3.png",
-      "downloadURL": "sources/en.batcave-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.batcave-v4.png",
+      "downloadURL": "sources/en.batcave-v4.aix",
       "languages": [
         "en"
       ],
@@ -277,9 +277,9 @@
     {
       "id": "en.freewebnovel",
       "name": "FreeWebNovel",
-      "version": 3,
-      "iconURL": "icons/en.freewebnovel-v3.png",
-      "downloadURL": "sources/en.freewebnovel-v3.aix",
+      "version": 4,
+      "iconURL": "icons/en.freewebnovel-v4.png",
+      "downloadURL": "sources/en.freewebnovel-v4.aix",
       "languages": [
         "en"
       ],
@@ -324,19 +324,6 @@
       ],
       "contentRating": 0,
       "baseURL": "https://guya.cubari.moe",
-      "minAppVersion": "0.7.1"
-    },
-    {
-      "id": "en.hennoveltranslations",
-      "name": "Hennoveltranslations",
-      "version": 1,
-      "iconURL": "icons/en.hennoveltranslations-v1.png",
-      "downloadURL": "sources/en.hennoveltranslations-v1.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 0,
-      "baseURL": "https://hennoveltranslations.com",
       "minAppVersion": "0.7.1"
     },
     {
@@ -795,19 +782,6 @@
       "minAppVersion": "0.8.3"
     },
     {
-      "id": "en.mkissa",
-      "name": "MKissa",
-      "version": 2,
-      "iconURL": "icons/en.mkissa-v2.png",
-      "downloadURL": "sources/en.mkissa-v2.aix",
-      "languages": [
-        "en"
-      ],
-      "contentRating": 1,
-      "baseURL": "https://mkissa.to",
-      "minAppVersion": "0.8.4"
-    },
-    {
       "id": "en.novelarchive",
       "name": "Novel Archive",
       "version": 3,
@@ -847,6 +821,32 @@
       "minAppVersion": "0.8.3"
     },
     {
+      "id": "en.novelfull",
+      "name": "NovelFull",
+      "version": 1,
+      "iconURL": "icons/en.novelfull-v1.png",
+      "downloadURL": "sources/en.novelfull-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://novelfull.net",
+      "minAppVersion": "0.8.3"
+    },
+    {
+      "id": "en.novelping",
+      "name": "NovelPing",
+      "version": 1,
+      "iconURL": "icons/en.novelping-v1.png",
+      "downloadURL": "sources/en.novelping-v1.aix",
+      "languages": [
+        "en"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://novelping.com",
+      "minAppVersion": "0.8.3"
+    },
+    {
       "id": "en.ragescans",
       "name": "Rage Scans",
       "version": 2,
@@ -875,9 +875,9 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 65,
-      "iconURL": "icons/en.readcomicsonline-v65.png",
-      "downloadURL": "sources/en.readcomicsonline-v65.aix",
+      "version": 66,
+      "iconURL": "icons/en.readcomicsonline-v66.png",
+      "downloadURL": "sources/en.readcomicsonline-v66.aix",
       "languages": [
         "en"
       ],
@@ -1148,9 +1148,9 @@
     {
       "id": "en.vymanga",
       "name": "VyManga",
-      "version": 1,
-      "iconURL": "icons/en.vymanga-v1.png",
-      "downloadURL": "sources/en.vymanga-v1.aix",
+      "version": 2,
+      "iconURL": "icons/en.vymanga-v2.png",
+      "downloadURL": "sources/en.vymanga-v2.aix",
       "languages": [
         "en"
       ],
@@ -1538,9 +1538,9 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 10,
-      "iconURL": "icons/multi.mangafire-v10.png",
-      "downloadURL": "sources/multi.mangafire-v10.aix",
+      "version": 12,
+      "iconURL": "icons/multi.mangafire-v12.png",
+      "downloadURL": "sources/multi.mangafire-v12.aix",
       "languages": [
         "en",
         "es",

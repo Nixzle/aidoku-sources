@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Legacy Public English Aidoku Sources",
-  "generatedAt": "2026-12-10T05:03:36+00:00",
-  "sourceCount": 44,
+  "generatedAt": "2026-12-21T22:06:01+00:00",
+  "sourceCount": 43,
   "catalogPolicy": "Older unique packages not present in the maintained catalog; these may no longer work",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -268,16 +268,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": null,
       "sha256": "b3b5b5e7a15a468f4c99ae0c8f3e0204a80b9904aad13ef1ed12d250f23c5fde"
-    },
-    {
-      "id": "en.novelfull",
-      "name": "Novel Full",
-      "version": 7,
-      "file": "sources/en.novelfull-v7.aix",
-      "repository": "tachibana-shin/aidoku-sources-next",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": null,
-      "sha256": "f59cf88a64a98b311c717d95e243e46c3033e3d98bff698d50d3572d5b8781ba"
     },
     {
       "id": "en.novelmic",

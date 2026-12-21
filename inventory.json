@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-20T18:26:26+00:00",
+  "generatedAt": "2026-12-21T22:06:01+00:00",
   "sourceCount": 114,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -87,12 +87,12 @@
     {
       "id": "en.batcave",
       "name": "BatCave",
-      "version": 3,
-      "file": "sources/en.batcave-v3.aix",
+      "version": 4,
+      "file": "sources/en.batcave-v4.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.batcave-v3.aix",
-      "sha256": "f0e18b2b4bf674d17758737cc100dd25749cea79d557777028d5a65b1382af24"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.batcave-v4.aix",
+      "sha256": "bf917968f6019eba3018e7b257266514d375599ba2a9d343dda5127fb484b711"
     },
     {
       "id": "en.bunmanga",
@@ -241,12 +241,12 @@
     {
       "id": "en.freewebnovel",
       "name": "FreeWebNovel",
-      "version": 3,
-      "file": "sources/en.freewebnovel-v3.aix",
+      "version": 4,
+      "file": "sources/en.freewebnovel-v4.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.freewebnovel-v3.aix",
-      "sha256": "ca3aab77c1a183a7d18c07a4c006f4e237fbc3ab3950ddb94cbb371c806b77d6"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.freewebnovel-v4.aix",
+      "sha256": "742ab49f66fad0e3c3c7d528d461560a3f46ed8abb180a6ddcbbb328fc3f67e3"
     },
     {
       "id": "en.genztoons",
@@ -277,16 +277,6 @@
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.guya-v2.aix",
       "sha256": "a243f9a1e5c077eec094dd23650871d868e597be477a4a03d08d31b1c267ef57"
-    },
-    {
-      "id": "en.hennoveltranslations",
-      "name": "Hennoveltranslations",
-      "version": 1,
-      "file": "sources/en.hennoveltranslations-v1.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.hennoveltranslations-v1.aix",
-      "sha256": "c4d624122957079f55c32702f9e4590d025b38ab9f94f158b2dfa4e51ff8e94f"
     },
     {
       "id": "en.hentai2read",
@@ -639,16 +629,6 @@
       "sha256": "c93b789f956dbeb3d826185fbb1be02512fd46833cedd81f8418e048f71c65b9"
     },
     {
-      "id": "en.mkissa",
-      "name": "MKissa",
-      "version": 2,
-      "file": "sources/en.mkissa-v2.aix",
-      "repository": "Aidoku-Community/sources",
-      "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.mkissa-v2.aix",
-      "sha256": "604330916cc07442fadad17e35ffb1e5b4ab07e4bd1a7dd20669ee45fa3179a9"
-    },
-    {
       "id": "en.novelarchive",
       "name": "Novel Archive",
       "version": 3,
@@ -679,6 +659,26 @@
       "sha256": "7eb921b33d8e552356dbf9e320a4d15f145263a7cea3e86ab42506d6ed148073"
     },
     {
+      "id": "en.novelfull",
+      "name": "NovelFull",
+      "version": 1,
+      "file": "sources/en.novelfull-v1.aix",
+      "repository": "Aidoku-Community/sources",
+      "license": "MIT OR Apache-2.0",
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.novelfull-v1.aix",
+      "sha256": "86a37c783c58139fa03f30ae6a567eb2b7093934e5e664ef6b71c2f8d6cb729d"
+    },
+    {
+      "id": "en.novelping",
+      "name": "NovelPing",
+      "version": 1,
+      "file": "sources/en.novelping-v1.aix",
+      "repository": "Aidoku-Community/sources",
+      "license": "MIT OR Apache-2.0",
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.novelping-v1.aix",
+      "sha256": "173fff04574db5e5927a164639fb1404975c1b905b764614fcabdecd494b0c17"
+    },
+    {
       "id": "en.ragescans",
       "name": "Rage Scans",
       "version": 2,
@@ -701,14 +701,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 65,
-      "file": "sources/en.readcomicsonline-v65.aix",
+      "version": 66,
+      "file": "sources/en.readcomicsonline-v66.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "aa21c2e81805fbe51162566cd627daa7c604b24a00d04db81917baeffd64a52e",
+      "sha256": "2beb044d0013db95aef7cd3e90957bc022ff4f95b18c0fe3606b03462fafdc64",
       "upstreamVersion": 3,
-      "upstreamSha256": "9c7d47fee897fa7613768127585f63d20e8af71bd4f9d5300e146b88530455dc",
+      "upstreamSha256": "87dca1a256fa69252532aa120e2b723ec715e9aa526fcc08af87aca08d8270fe",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -915,12 +915,12 @@
     {
       "id": "en.vymanga",
       "name": "VyManga",
-      "version": 1,
-      "file": "sources/en.vymanga-v1.aix",
+      "version": 2,
+      "file": "sources/en.vymanga-v2.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.vymanga-v1.aix",
-      "sha256": "bdd0096a28accc643445fc261b6f595db8107e80324fe98522261ab7ada32e8d"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.vymanga-v2.aix",
+      "sha256": "18a4896129a6bbc35474a16aefbf4ede183bf84a553d672bf5f097df767a7b39"
     },
     {
       "id": "en.webnex",
@@ -1075,12 +1075,12 @@
     {
       "id": "multi.mangafire",
       "name": "MangaFire",
-      "version": 10,
-      "file": "sources/multi.mangafire-v10.aix",
+      "version": 12,
+      "file": "sources/multi.mangafire-v12.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v10.aix",
-      "sha256": "0e09f9736bb03adf9d6e96839515b376a02607a06e021447fa28934211302a6c"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.mangafire-v12.aix",
+      "sha256": "887a125dbb9592d9b9a7480dd26e79d597652177585b932b097dc9b83ed0a1df"
     },
     {
       "id": "multi.mangaplus",

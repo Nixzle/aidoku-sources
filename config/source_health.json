@@ -7,8 +7,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-19",
-      "lastProbeAt": "2026-12-19T18:28:02+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -19,8 +19,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-01T05:02:52+00:00",
       "severity": "high",
       "functional": "not_tested"
@@ -31,8 +31,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -43,8 +43,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-02T12:28:32+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -55,8 +55,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00",
       "severity": "high",
       "functional": "not_tested"
@@ -74,14 +74,14 @@
       "functional": "not_tested"
     },
     "en.hennoveltranslations": {
-      "status": "failing",
+      "status": "quarantined",
       "classification": "connection_failure",
       "httpStatus": null,
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-19T18:28:02+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
@@ -91,8 +91,8 @@
       "httpStatus": 503,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-17T19:01:28+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -103,8 +103,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-12T21:28:33+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -115,8 +115,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-29T21:46:03+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -127,8 +127,8 @@
       "httpStatus": null,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -139,8 +139,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-12T07:05:26+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -151,8 +151,8 @@
       "httpStatus": 401,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-30T19:24:22+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -199,21 +199,21 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
     "en.mkissa": {
-      "status": "failing",
+      "status": "quarantined",
       "classification": "timeout",
       "httpStatus": null,
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-19T18:28:02+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
@@ -223,21 +223,33 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-08T18:50:24+00:00",
+      "severity": "warning",
+      "functional": "not_tested"
+    },
+    "en.novelping": {
+      "status": "protected",
+      "classification": "cloudflare_protected",
+      "httpStatus": 403,
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 0,
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
     "en.nyxscans": {
       "status": "quarantined",
-      "classification": "http_error",
-      "httpStatus": 307,
+      "classification": "ok",
+      "httpStatus": 200,
       "consecutiveFailures": 3,
-      "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
+      "consecutiveSuccesses": 1,
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
@@ -247,8 +259,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-11T21:26:32+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -259,8 +271,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-10T20:50:09+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -271,8 +283,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00",
       "severity": "high",
       "functional": "not_tested"
@@ -283,8 +295,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -295,8 +307,8 @@
       "httpStatus": 526,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-18T18:56:45+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -307,21 +319,9 @@
       "httpStatus": null,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-10T05:03:31+00:00",
-      "severity": "warning",
-      "functional": "not_tested"
-    },
-    "en.toonily": {
-      "status": "protected",
-      "classification": "cloudflare_protected",
-      "httpStatus": 403,
-      "consecutiveFailures": 0,
-      "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
@@ -331,8 +331,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -343,8 +343,8 @@
       "httpStatus": null,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -355,8 +355,8 @@
       "httpStatus": null,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -367,8 +367,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-16T23:23:59+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -379,8 +379,8 @@
       "httpStatus": null,
       "consecutiveFailures": 3,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -391,8 +391,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -403,8 +403,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -415,8 +415,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-27T22:43:42+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -427,8 +427,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-04T22:00:52+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -439,8 +439,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -451,8 +451,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -463,9 +463,21 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00",
+      "severity": "warning",
+      "functional": "not_tested"
+    },
+    "multi.nhentai": {
+      "status": "protected",
+      "classification": "cloudflare_protected",
+      "httpStatus": 403,
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 0,
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00",
       "severity": "warning",
       "functional": "not_tested"
     },
@@ -475,8 +487,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-29T21:46:03+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -487,8 +499,8 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00",
       "severity": "warning",
       "functional": "not_tested"
@@ -499,19 +511,19 @@
       "httpStatus": 403,
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0,
-      "lastObservationDate": "2026-12-20",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastObservationDate": "2026-12-21",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-26T22:59:50+00:00",
       "severity": "warning",
       "functional": "not_tested"
     }
   },
-  "lastSweepAt": "2026-12-20T18:25:38+00:00",
-  "lastSweepDate": "2026-12-20",
+  "lastSweepAt": "2026-12-21T22:05:12+00:00",
+  "lastSweepDate": "2026-12-21",
   "lastSweepSummary": {
-    "attempted": 123,
-    "conclusive": 118,
-    "conclusiveRatio": 0.959349593495935,
+    "attempted": 125,
+    "conclusive": 121,
+    "conclusiveRatio": 0.968,
     "networkObserved": true,
     "accepted": true,
     "reason": "accepted",
@@ -568,13 +580,13 @@
   },
   "probes": {
     "en.armageddon": {
-      "classification": "redirect_blocked",
-      "httpStatus": null,
-      "conclusive": false,
-      "reachable": false,
+      "classification": "forbidden",
+      "httpStatus": 403,
+      "conclusive": true,
+      "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00"
     },
     "en.artlapsa": {
       "classification": "ok",
@@ -582,7 +594,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.asmotoon": {
@@ -591,7 +603,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-12T21:28:33+00:00"
     },
     "en.asurascans": {
@@ -600,7 +612,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.athreascans": {
@@ -609,7 +621,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.atsumaru": {
@@ -618,7 +630,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-01T05:02:52+00:00"
     },
     "en.batcave": {
@@ -627,7 +639,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.bunmanga": {
@@ -636,7 +648,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.chikari": {
@@ -645,7 +657,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-02T12:28:32+00:00"
     },
     "en.cocomic": {
@@ -654,7 +666,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.comixws": {
@@ -663,7 +675,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.dankefurslesen": {
@@ -672,7 +684,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.desirescans": {
@@ -681,7 +693,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.divascans": {
@@ -690,7 +702,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-16T23:23:59+00:00"
     },
     "en.drakescans": {
@@ -699,7 +711,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-29T13:39:18+00:00"
     },
     "en.dynastyscans": {
@@ -708,7 +720,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.elftoon": {
@@ -717,7 +729,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-03T17:57:44+00:00"
     },
     "en.erisscans": {
@@ -726,7 +738,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-12T21:28:33+00:00"
     },
     "en.evascans": {
@@ -735,7 +747,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-14T05:05:44+00:00"
     },
     "en.ezmanga": {
@@ -744,7 +756,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.flamecomics": {
@@ -753,7 +765,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-09T19:32:58+00:00"
     },
     "en.freewebnovel": {
@@ -762,7 +774,7 @@
       "conclusive": false,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.genztoons": {
@@ -771,7 +783,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.gourmetscans": {
@@ -780,7 +792,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.grimscans": {
@@ -798,7 +810,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.hennoveltranslations": {
@@ -807,7 +819,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.hentai2read": {
@@ -816,7 +828,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-23T18:22:47+00:00"
     },
     "en.hijalascans": {
@@ -825,7 +837,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-15T11:28:20+00:00"
     },
     "en.hivescans": {
@@ -834,7 +846,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.kaizenscan": {
@@ -843,7 +855,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-12T21:28:33+00:00"
     },
     "en.kaynscans": {
@@ -852,7 +864,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-16T23:23:59+00:00"
     },
     "en.kenscans": {
@@ -861,7 +873,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-29T21:46:03+00:00"
     },
     "en.kewnscans": {
@@ -870,7 +882,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-12T21:28:33+00:00"
     },
     "en.kingofshojo": {
@@ -879,7 +891,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-08T18:50:24+00:00"
     },
     "en.kitsunedawn": {
@@ -888,7 +900,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.ksgroupscans": {
@@ -897,7 +909,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.lagoonscans": {
@@ -906,7 +918,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-10T20:50:09+00:00"
     },
     "en.lewdmanhwa": {
@@ -915,7 +927,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-18T18:56:45+00:00"
     },
     "en.lunatoons": {
@@ -924,7 +936,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-12T07:05:26+00:00"
     },
     "en.madaradex": {
@@ -933,7 +945,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.madarascans": {
@@ -942,7 +954,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-11T21:26:32+00:00"
     },
     "en.madokami": {
@@ -951,7 +963,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-30T19:24:22+00:00"
     },
     "en.magusmanga": {
@@ -960,7 +972,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangabat": {
@@ -969,7 +981,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangademon": {
@@ -978,7 +990,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangadistrict": {
@@ -987,7 +999,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangafree": {
@@ -996,7 +1008,7 @@
       "conclusive": false,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
     },
     "en.mangago": {
@@ -1005,7 +1017,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangak": {
@@ -1014,7 +1026,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-02T22:47:14+00:00"
     },
     "en.mangakakalot": {
@@ -1023,7 +1035,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-21T20:32:12+00:00"
     },
     "en.mangakatana": {
@@ -1032,7 +1044,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.mangamaniacs": {
@@ -1041,7 +1053,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.manganato": {
@@ -1050,7 +1062,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.manganelo": {
@@ -1059,7 +1071,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangaowlio": {
@@ -1068,7 +1080,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.mangapill": {
@@ -1077,7 +1089,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-10T05:03:31+00:00"
     },
     "en.mangareadorg": {
@@ -1086,7 +1098,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.mangasect": {
@@ -1104,7 +1116,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.mangataro": {
@@ -1113,7 +1125,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-12T07:05:26+00:00"
     },
     "en.mangatx": {
@@ -1140,7 +1152,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
     },
     "en.manhuaplusorg": {
@@ -1149,7 +1161,7 @@
       "conclusive": false,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.manhwa18net": {
@@ -1158,7 +1170,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-20T21:49:41+00:00"
     },
     "en.manhwax": {
@@ -1167,7 +1179,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-19T22:09:57+00:00"
     },
     "en.mistscans": {
@@ -1176,7 +1188,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-14T05:05:44+00:00"
     },
     "en.mkissa": {
@@ -1185,7 +1197,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.novelarchive": {
@@ -1194,7 +1206,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-08T18:50:24+00:00"
     },
     "en.novelbuddy": {
@@ -1203,7 +1215,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.noveldex": {
@@ -1212,17 +1224,35 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
-    "en.nyxscans": {
-      "classification": "http_error",
-      "httpStatus": 307,
+    "en.novelfull": {
+      "classification": "ok",
+      "httpStatus": 200,
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-18T18:56:45+00:00"
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00"
+    },
+    "en.novelping": {
+      "classification": "cloudflare_protected",
+      "httpStatus": 403,
+      "conclusive": true,
+      "reachable": true,
+      "functional": "not_tested",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00"
+    },
+    "en.nyxscans": {
+      "classification": "ok",
+      "httpStatus": 200,
+      "conclusive": true,
+      "reachable": true,
+      "functional": "not_tested",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00"
     },
     "en.ragescans": {
       "classification": "cloudflare_protected",
@@ -1230,7 +1260,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-11T21:26:32+00:00"
     },
     "en.ravenscans": {
@@ -1239,7 +1269,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-10T20:50:09+00:00"
     },
     "en.readcomicsonline": {
@@ -1248,7 +1278,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.renascans": {
@@ -1257,7 +1287,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.rinkocomics": {
@@ -1266,7 +1296,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-29T21:46:03+00:00"
     },
     "en.ritharscans": {
@@ -1275,7 +1305,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.rizzfables": {
@@ -1284,7 +1314,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-16T06:58:41+00:00"
     },
     "en.rokaricomics": {
@@ -1293,7 +1323,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-08T18:50:24+00:00"
     },
     "en.roliascan": {
@@ -1302,7 +1332,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-19T22:09:57+00:00"
     },
     "en.s2read": {
@@ -1311,7 +1341,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.sanascans": {
@@ -1320,7 +1350,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-16T23:23:59+00:00"
     },
     "en.scythescans": {
@@ -1329,7 +1359,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-13T20:54:16+00:00"
     },
     "en.sirenscans": {
@@ -1338,7 +1368,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-29T21:46:03+00:00"
     },
     "en.stonescape": {
@@ -1347,7 +1377,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.tcbscans": {
@@ -1356,7 +1386,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.templescan": {
@@ -1365,7 +1395,7 @@
       "conclusive": false,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-11T07:08:10+00:00"
     },
     "en.thunderscans": {
@@ -1374,7 +1404,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-11T21:26:32+00:00"
     },
     "en.timelesstoons": {
@@ -1383,17 +1413,17 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.toonily": {
-      "classification": "cloudflare_protected",
-      "httpStatus": 403,
+      "classification": "ok",
+      "httpStatus": 200,
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00"
     },
     "en.toonilyme": {
       "classification": "ok",
@@ -1401,7 +1431,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-26T19:57:31+00:00"
     },
     "en.toonkotsu": {
@@ -1410,7 +1440,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
     },
     "en.toonx": {
@@ -1419,7 +1449,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-18T18:56:45+00:00"
     },
     "en.toonz": {
@@ -1428,7 +1458,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-18T18:56:45+00:00"
     },
     "en.tritiniascans": {
@@ -1437,7 +1467,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.valirscans": {
@@ -1446,7 +1476,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-16T23:23:59+00:00"
     },
     "en.violetscans": {
@@ -1455,7 +1485,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-14T05:05:44+00:00"
     },
     "en.vortexscans": {
@@ -1464,7 +1494,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-16T06:58:41+00:00"
     },
     "en.vymanga": {
@@ -1473,7 +1503,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-22T20:43:55+00:00"
     },
     "en.webnex": {
@@ -1482,7 +1512,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-24T01:41:14+00:00"
     },
     "en.webtoonclub": {
@@ -1491,7 +1521,7 @@
       "conclusive": true,
       "reachable": false,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-18T18:56:45+00:00"
     },
     "en.webtoonxyz": {
@@ -1500,7 +1530,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "en.weebcentral": {
@@ -1509,7 +1539,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "en.writerscans": {
@@ -1518,7 +1548,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-09T00:43:10+00:00"
     },
     "en.zazamanga": {
@@ -1527,7 +1557,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "en.zinmanga": {
@@ -1536,7 +1566,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-08T03:32:54+00:00"
     },
     "multi.cubari": {
@@ -1545,7 +1575,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.ehentai": {
@@ -1554,7 +1584,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-30T19:22:21+00:00"
     },
     "multi.grabberzone": {
@@ -1563,7 +1593,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-10-31T18:34:45+00:00"
     },
     "multi.hitomi": {
@@ -1572,7 +1602,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.kagane": {
@@ -1581,7 +1611,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-27T22:43:42+00:00"
     },
     "multi.lanraragi": {
@@ -1590,7 +1620,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.mangaball": {
@@ -1599,7 +1629,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-04T22:00:52+00:00"
     },
     "multi.mangadex": {
@@ -1608,7 +1638,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.mangadotnet": {
@@ -1617,7 +1647,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
     },
     "multi.mangafire": {
@@ -1626,7 +1656,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "multi.mangaplus": {
@@ -1635,7 +1665,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.myreadingmanga": {
@@ -1644,17 +1674,17 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.nhentai": {
-      "classification": "ok",
-      "httpStatus": 200,
+      "classification": "cloudflare_protected",
+      "httpStatus": 403,
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
-      "lastStateChangeAt": "2026-12-20T18:25:38+00:00"
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
+      "lastStateChangeAt": "2026-12-21T22:05:12+00:00"
     },
     "multi.onisaga": {
       "classification": "cloudflare_protected",
@@ -1662,7 +1692,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-29T21:46:03+00:00"
     },
     "multi.sumidoku": {
@@ -1671,7 +1701,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-05T21:05:35+00:00"
     },
     "multi.suwayomi": {
@@ -1680,7 +1710,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.webtoon": {
@@ -1689,7 +1719,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-09-27T15:00:54+00:00"
     },
     "multi.xcomic": {
@@ -1698,7 +1728,7 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-12-19T18:28:02+00:00"
     },
     "multi.yaoime": {
@@ -1707,16 +1737,16 @@
       "conclusive": true,
       "reachable": true,
       "functional": "not_tested",
-      "lastProbeAt": "2026-12-20T18:25:38+00:00",
+      "lastProbeAt": "2026-12-21T22:05:12+00:00",
       "lastStateChangeAt": "2026-11-26T22:59:50+00:00"
     }
   },
-  "lastHealthSweepDate": "2026-12-20",
-  "lastHealthSweepAt": "2026-12-20T18:25:38+00:00",
+  "lastHealthSweepDate": "2026-12-21",
+  "lastHealthSweepAt": "2026-12-21T22:05:12+00:00",
   "lastSweep": {
-    "attempted": 123,
-    "conclusive": 118,
-    "conclusiveRatio": 0.959349593495935,
+    "attempted": 125,
+    "conclusive": 121,
+    "conclusiveRatio": 0.968,
     "networkObserved": true,
     "accepted": true,
     "reason": "accepted",
