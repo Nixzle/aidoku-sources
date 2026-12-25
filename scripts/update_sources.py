@@ -60,6 +60,10 @@ APP_VERSION_RE = re.compile(r"^\d+\.\d+(?:\.\d+)?(?:[-+][0-9A-Za-z.-]+)?$")
 SOURCE_PREFERENCES: dict[str, str] = {}
 ACTIVE_REPOSITORY = "Aidoku-Community/sources"
 
+# Retired 2026-12-25: both tachibana-shin gh-pages indices return HTTP 404.
+# Neither holds any maintained inventory entries in the 2026-12-21 build.
+# Keep previous published legacy files intact; never weaken the fail-closed
+# path that protects active or cached upstream packages.
 # Only repositories whose packages may be publicly redistributed are included.
 # Higher priority wins when two repositories publish the same source or website.
 UPSTREAMS = (
@@ -68,13 +72,6 @@ UPSTREAMS = (
         "index": "https://aidoku-community.github.io/sources/index.min.json",
         "asset_base": "https://aidoku-community.github.io/sources/",
         "priority": 300,
-        "license": "MIT OR Apache-2.0",
-    },
-    {
-        "name": "tachibana-shin/aidoku-sources-next",
-        "index": "https://raw.githubusercontent.com/tachibana-shin/aidoku-sources-next/gh-pages/index.min.json",
-        "asset_base": "https://raw.githubusercontent.com/tachibana-shin/aidoku-sources-next/gh-pages/",
-        "priority": 200,
         "license": "MIT OR Apache-2.0",
     },
     {
@@ -87,6 +84,14 @@ UPSTREAMS = (
         # not silently widen the reviewed public surface.
         "includeIds": ("en.atsumaru",),
     },
+)
+
+
+# These feeds are dead. Carry only packages already published and validated
+# in our last-known-good legacy catalog. Never fetch or discover new sources
+# from these URLs. If the cached package is missing or corrupt, the existing
+# minimum-count and removal safeguards still block publication.
+RETIRED_CACHE_ONLY_UPSTREAMS = (
     {
         "name": "tachibana-shin/aidoku-community-sources",
         "index": "https://raw.githubusercontent.com/tachibana-shin/aidoku-community-sources/gh-pages/index.min.json",
@@ -1531,6 +1536,17 @@ def main() -> None:
     indexed_entries: list[tuple[dict, dict]] = []
     cached_only_candidates: list[dict] = []
     current_entries = {**current_index, **legacy_index}
+    for retired in RETIRED_CACHE_ONLY_UPSTREAMS:
+        frozen = cached_candidates_for_repository(
+            retired, cache, current_entries, min_app_version_overrides
+        )
+        if frozen:
+            cached_only_candidates.extend(frozen)
+            print(
+                f"NOTICE: {retired['name']} is offline; retained "
+                f"{len(frozen)} checksum-verified legacy package(s) from local cache"
+            )
+
     for upstream in UPSTREAMS:
         index_host = _safe_https_url(str(upstream["index"]), "upstream index").hostname.casefold()
         try:
@@ -1676,7 +1692,7 @@ def main() -> None:
         "Nixzle's Legacy English Aidoku Sources",
         "Nixzle's Legacy Public English Aidoku Sources",
         "Older unique packages not present in the maintained catalog; these may no longer work",
-        UPSTREAMS,
+        UPSTREAMS + RETIRED_CACHE_ONLY_UPSTREAMS,
     )
     _write_health_state_if_changed(health_state)
     write_status_report(
