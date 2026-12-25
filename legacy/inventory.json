@@ -1,6 +1,6 @@
 {
   "name": "Nixzle's Legacy Public English Aidoku Sources",
-  "generatedAt": "2026-12-21T22:06:01+00:00",
+  "generatedAt": "2026-12-25T02:41:15+00:00",
   "sourceCount": 43,
   "catalogPolicy": "Older unique packages not present in the maintained catalog; these may no longer work",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
@@ -19,11 +19,6 @@
     {
       "repository": "Aidoku-Community/sources",
       "index": "https://aidoku-community.github.io/sources/index.min.json",
-      "license": "MIT OR Apache-2.0"
-    },
-    {
-      "repository": "tachibana-shin/aidoku-sources-next",
-      "index": "https://raw.githubusercontent.com/tachibana-shin/aidoku-sources-next/gh-pages/index.min.json",
       "license": "MIT OR Apache-2.0"
     },
     {

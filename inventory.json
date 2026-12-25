@@ -1,7 +1,7 @@
 {
   "name": "Nixzle's Maintained Public English Aidoku Sources",
-  "generatedAt": "2026-12-21T22:06:01+00:00",
-  "sourceCount": 114,
+  "generatedAt": "2026-12-25T02:41:13+00:00",
+  "sourceCount": 116,
   "catalogPolicy": "Active Aidoku community packages plus explicitly reviewed promoted sources; broken sources are quarantined",
   "languagePolicy": "English or multilingual entries advertising en, All, or multi",
   "excludedPersonalUseOnly": [
@@ -55,6 +55,16 @@
       "sha256": "73591547c107e0ca6e485ee8c53a18cd6a2981a2ae9b092d66c300efe29344a5"
     },
     {
+      "id": "en.asterscans",
+      "name": "Aster Scans",
+      "version": 1,
+      "file": "sources/en.asterscans-v1.aix",
+      "repository": "Aidoku-Community/sources",
+      "license": "MIT OR Apache-2.0",
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.asterscans-v1.aix",
+      "sha256": "bede2717c02341fc138dbfd8663c4e179498b3b74044844614aa9a30266f2404"
+    },
+    {
       "id": "en.asurascans",
       "name": "Asura Scans",
       "version": 20,
@@ -77,12 +87,12 @@
     {
       "id": "en.atsumaru",
       "name": "Atsumaru",
-      "version": 2,
-      "file": "sources/en.atsumaru-v2.aix",
+      "version": 3,
+      "file": "sources/en.atsumaru-v3.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v2.aix",
-      "sha256": "42b0f06c82dc1819f3fba27855892fdbb6b3e3ad9609dfe2927807ab0da82203"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.atsumaru-v3.aix",
+      "sha256": "43868e350e6123547c42267506cf2e15486695a81e95b1623ee357859c72b680"
     },
     {
       "id": "en.batcave",
@@ -679,6 +689,16 @@
       "sha256": "173fff04574db5e5927a164639fb1404975c1b905b764614fcabdecd494b0c17"
     },
     {
+      "id": "en.nyxscans",
+      "name": "Nyx Scans",
+      "version": 2,
+      "file": "sources/en.nyxscans-v2.aix",
+      "repository": "Aidoku-Community/sources",
+      "license": "MIT OR Apache-2.0",
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.nyxscans-v2.aix",
+      "sha256": "b8df2fec809c748b0b282e3e51d2ee87a675f8b3fb73e18a5aa347204b53e1fd"
+    },
+    {
       "id": "en.ragescans",
       "name": "Rage Scans",
       "version": 2,
@@ -701,14 +721,14 @@
     {
       "id": "en.readcomicsonline",
       "name": "Read Comics Online",
-      "version": 66,
-      "file": "sources/en.readcomicsonline-v66.aix",
+      "version": 67,
+      "file": "sources/en.readcomicsonline-v67.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
       "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.readcomicsonline-v3.aix",
-      "sha256": "2beb044d0013db95aef7cd3e90957bc022ff4f95b18c0fe3606b03462fafdc64",
+      "sha256": "6c49f507996cf544bf8724bbec4f6bb4bbc528d6119aed019dfe07acc827ade5",
       "upstreamVersion": 3,
-      "upstreamSha256": "87dca1a256fa69252532aa120e2b723ec715e9aa526fcc08af87aca08d8270fe",
+      "upstreamSha256": "b6d20b5808228b6b8a037dcb09fe72207ab9578d8964559c1e2bec69cc4d39e7",
       "upstreamWasmSha256": "4f1c54f0dfca04467d288ffc8eb937783a34d196a0a40a8be6222f6074d4f5de",
       "publicationTransform": "metadata-version-v1"
     },
@@ -865,12 +885,12 @@
     {
       "id": "en.toonkotsu",
       "name": "Toonkotsu",
-      "version": 4,
-      "file": "sources/en.toonkotsu-v4.aix",
+      "version": 5,
+      "file": "sources/en.toonkotsu-v5.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v4.aix",
-      "sha256": "47a9e794a18652d07a5d892d19ae508dad6ac3fe9a391bdd61d80b66b2cbfbbb"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/en.toonkotsu-v5.aix",
+      "sha256": "f8fdc3ad840f184e795ebaa1fce74249d31530c194d8b5cdbf6731b06338b194"
     },
     {
       "id": "en.tritiniascans",
@@ -1145,12 +1165,12 @@
     {
       "id": "multi.webtoon",
       "name": "WEBTOON",
-      "version": 5,
-      "file": "sources/multi.webtoon-v5.aix",
+      "version": 6,
+      "file": "sources/multi.webtoon-v6.aix",
       "repository": "Aidoku-Community/sources",
       "license": "MIT OR Apache-2.0",
-      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.webtoon-v5.aix",
-      "sha256": "e17cf5d367c2079fe76b580893b065eb6a547e3b6d5a74845153e49e33036840"
+      "upstreamPackageURL": "https://aidoku-community.github.io/sources/sources/multi.webtoon-v6.aix",
+      "sha256": "48d6716be21bf523777ffe84159883be9c74727a7ec2195f6c5d94d5e208aaea"
     },
     {
       "id": "multi.xcomic",

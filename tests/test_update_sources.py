@@ -29,6 +29,42 @@ def make_aix(source_id: str = "en.example", version: int = 3) -> bytes:
     return output.getvalue()
 
 
+class ActiveUpstreamConfigTests(unittest.TestCase):
+    def test_no_retired_tachibana_gh_pages_feeds(self):
+        names = {item["name"] for item in updater.UPSTREAMS}
+        self.assertNotIn("tachibana-shin/aidoku-sources-next", names)
+        self.assertNotIn("tachibana-shin/aidoku-community-sources", names)
+        self.assertIn("Aidoku-Community/sources", names)
+        self.assertIn("Amqx/sources", names)
+        self.assertEqual(len(names), len(updater.UPSTREAMS))
+        self.assertEqual(
+            {value["name"] for value in updater.RETIRED_CACHE_ONLY_UPSTREAMS},
+            {"tachibana-shin/aidoku-community-sources"},
+        )
+        self.assertTrue(
+            names.isdisjoint({value["name"] for value in updater.RETIRED_CACHE_ONLY_UPSTREAMS})
+        )
+
+    def test_retired_repository_recovers_only_validated_existing_packages(self):
+        frozen = updater.RETIRED_CACHE_ONLY_UPSTREAMS[0]
+        package = make_aix()
+        cache = {(frozen["name"], "en.example", 3): package}
+        entry = {"en.example": {"id": "en.example", "version": 3, "baseURL": "https://example.com"}}
+        recovered = updater.cached_candidates_for_repository(frozen, cache, entry, {})
+        self.assertEqual(len(recovered), 1)
+        self.assertEqual(recovered[0]["package"], package)
+        self.assertEqual(recovered[0]["repository"], frozen["name"])
+        self.assertEqual(
+            updater.cached_candidates_for_repository(frozen, {}, entry, {}), []
+        )
+        self.assertEqual(
+            updater.cached_candidates_for_repository(
+                frozen, {(frozen["name"], "en.example", 3): b"not-a-package"}, entry, {}
+            ),
+            [],
+        )
+
+
 class UrlSafetyTests(unittest.TestCase):
     def setUp(self):
         self.upstream = {
